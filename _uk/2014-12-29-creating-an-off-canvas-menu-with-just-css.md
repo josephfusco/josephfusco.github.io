@@ -6,7 +6,7 @@ tags: [CSS]
 
 Висувні меню з’являються всюди, і на це є причина. Вони дають зосередитися на вмісті, чудово підходять для сенсорних пристроїв і добре працюють в адаптивній верстці.
 
-Це підхід до висувного меню лише на CSS, тож нам знадобиться перемикач із прапорця, який вмикатиме відкритий і закритий стани. Якщо ви зараз думаєте: «Як же це прапорець відкриє меню на самому CSS?», не хвилюйтеся! Трохи далі розберемо, як це працює.
+Це підхід до висувного меню лише на CSS, тож нам знадобиться прапорець-перемикач для відкритого і закритого станів. Якщо ви зараз думаєте: «Як же це прапорець відкриє меню на самому CSS?», не хвилюйтеся! Трохи далі розберемо, як це працює.
 
 ```html
 <body>
@@ -76,7 +76,7 @@ tags: [CSS]
 
 ## Меню
 
-Наше меню буде загорнуте в header, який матиме фіксоване положення і буде зсунутий за край ліворуч на свою ширину. Для overflow варто задати auto, щоб на менших екранах вашим сайтом було не важко користуватися.
+Наше меню буде загорнуте в header, який матиме фіксоване положення і буде зсунутий за край ліворуч на свою ширину. Для overflow варто задати auto, щоб на менших екранах вашим сайтом було зручно користуватися.
 
 ```css
 header {
@@ -148,5 +148,5 @@ body {
 
 ## Демо
 
-<p data-height="300" data-theme-id="27795" data-slug-hash="bNwQGJ" data-default-tab="result" data-user="fusco" data-embed-version="2" data-pen-title="CSS Triggered Side Menu" class="codepen">Дивіться Pen <a href="http://codepen.io/fusco/pen/bNwQGJ/">CSS Triggered Side Menu</a> від Joseph Fusco (<a href="http://codepen.io/fusco">@fusco</a>) на <a href="http://codepen.io">CodePen</a>.</p>
+<p data-height="300" data-theme-id="27795" data-slug-hash="bNwQGJ" data-default-tab="result" data-user="fusco" data-embed-version="2" data-pen-title="CSS Triggered Side Menu" class="codepen">Дивіться Pen <a href="http://codepen.io/fusco/pen/bNwQGJ/">CSS Triggered Side Menu</a>, автор Joseph Fusco (<a href="http://codepen.io/fusco">@fusco</a>) на <a href="http://codepen.io">CodePen</a>.</p>
 <script async src="https://production-assets.codepen.io/assets/embed/ei.js"></script>

@@ -39,7 +39,7 @@
       var path = el.querySelector('.moon-shade'), words = el.querySelector('[data-moon-phase]');
       if (path) { path.setAttribute('d', s.d); path.setAttribute('transform', 'translate(6 6)' + (s.flip ? ' scale(-1 1)' : '')); }
       if (words) words.textContent = name(e);
-      el.setAttribute('aria-label', UK ? 'Місяць зараз: ' + name(e) + '. Відкрити дослідник Місяця' : 'The Moon now: ' + name(e) + '. Open the Moon explorer');
+      el.setAttribute('aria-label', UK ? 'Місяць зараз: ' + name(e) + '. Відкрити огляд Місяця' : 'The Moon now: ' + name(e) + '. Open the Moon explorer');
     });
   }
   if (typeof module !== 'undefined') { module.exports = { elongation: elongation, name: name }; return; }

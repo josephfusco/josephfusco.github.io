@@ -4,7 +4,7 @@ permalink: /uk/how-to-force-hardware-acceleration-in-your-css
 tags: [CSS]
 ---
 
-Хочете, щоб ваші CSS-анімації були ідеально плавними? Можливо, варто перекласти цю роботу на GPU (графічний процесор). Таке перекладання називають апаратним прискоренням. Деякі властивості, як-от 3D-трансформації, GPU обробляє й так, але браузер можна до цього і підштовхнути.
+Хочете, щоб ваші CSS-анімації були ідеально плавними? Можливо, варто перекласти цю роботу на GPU (графічний процесор). Таке перекладання називають апаратним прискоренням. Деякі властивості, як-от 3D-трансформації, GPU обробляє й так, але браузер можна змусити до цього й хитрістю.
 
 ```css
 .box {
@@ -19,7 +19,7 @@ tags: [CSS]
 
 Жоден із цих варіантів нічого не змінить на вигляд, але скаже браузерові: «Ого, друже, для CPU це занадто гаряче, відправ це кудись в інше місце».
 
-Щоразу, коли ми працюємо з 3D-трансформаціями, продуктивність може зрости ще й від того, що додати perspective і backface-visibility.
+Коли ми працюємо з 3D-трансформаціями, продуктивність може зрости, якщо додати ще й perspective і backface-visibility.
 
 ```css
 .box {
@@ -29,7 +29,7 @@ tags: [CSS]
 }
 ```
 
-*Майте на увазі, що я не використовував вендорні префікси, щоб показати ідею без усього цього зайвого набору префіксів.
+*Майте на увазі, що я не використовував вендорні префікси, щоб показати ідею без усього цього нагромадження префіксів.
 
 ## А що з JavaScript?
 
@@ -39,5 +39,5 @@ JavaScript варто використовувати тоді, коли анім
 
 Нижче поруч показано CSS з апаратним прискоренням, CSS без нього та анімацію на jQuery. Видно, що translate замість left робить те саме, але рух виходить стабільнішим і плавнішим, хоч на цьому рівні різниця ледь помітна.
 
-<p data-height="268" data-theme-id="7049" data-slug-hash="OPRpPM" data-default-tab="result" data-user="fusco" class='codepen'>Дивіться Pen <a href='http://codepen.io/fusco/pen/OPRpPM/'>Animation Experiment with Hardware Acceleration</a> від Joseph Fusco (<a href='http://codepen.io/fusco'>@fusco</a>) на <a href='http://codepen.io'>CodePen</a>.</p>
+<p data-height="268" data-theme-id="7049" data-slug-hash="OPRpPM" data-default-tab="result" data-user="fusco" class='codepen'>Дивіться Pen <a href='http://codepen.io/fusco/pen/OPRpPM/'>Animation Experiment with Hardware Acceleration</a>, автор Joseph Fusco (<a href='http://codepen.io/fusco'>@fusco</a>) на <a href='http://codepen.io'>CodePen</a>.</p>
 <script async src="//assets.codepen.io/assets/embed/ei.js"></script>

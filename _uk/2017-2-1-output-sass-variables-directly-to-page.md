@@ -10,7 +10,7 @@ tags: [Sass]
 
 ![виведена змінна Sass]({{ site.url }}/assets/images/output-sass-variable-0.png)
 
-Не вдаючись одночасно до `html:before` і `html:after`, ці два елементи можна розділити за допомогою `\A`, щоб читалося легше.
+Щоб не використовувати і `html:before`, і `html:after`, ці два елементи можна розділити за допомогою `\A`: так читається легше.
 
 ![виведена змінна Sass із новим рядком]({{ site.url }}/assets/images/output-sass-variable-1.png)
 

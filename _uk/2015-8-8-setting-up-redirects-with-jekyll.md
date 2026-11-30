@@ -4,7 +4,7 @@ permalink: /uk/setting-up-redirects-with-jekyll
 tags: [Jekyll]
 ---
 
-Якщо ви, як і я, розміщуєте свій сайт на Jekyll у GitHub, дечим доводиться жертвувати. На жаль, GitHub Pages не підтримує `.htaccess`. Тож варіантів для переспрямувань лишається дуже мало. Я натрапив на чудовий плагін [Jekyll Redirect From](https://github.com/jekyll/jekyll-redirect-from), з яким переспрямування налаштовуються досить легко.
+Якщо ви, як і я, розміщуєте свій сайт на Jekyll на GitHub, дечим доводиться жертвувати. На жаль, GitHub Pages не підтримує `.htaccess`. Тож варіантів для переспрямувань лишається дуже мало. Я натрапив на чудовий плагін [Jekyll Redirect From](https://github.com/jekyll/jekyll-redirect-from), з яким переспрямування налаштовуються досить легко.
 
 ## Встановлення
 
