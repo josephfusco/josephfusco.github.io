@@ -1,0 +1,163 @@
+---
+layout: default
+title: Дизайн
+permalink: /uk/design/
+---
+<div class="wrap">
+	<div class="prose">
+		<h1>Дизайн</h1>
+		<p class="meta">Кольори, шрифти, деталі.</p>
+		<p>Сайт набрано як лист на бавовняному папері. Caslon для слів, Atkinson Hyperlegible для структури, і рядок заввишки 1.75rem, на якому стоїть усе. Птахи на дроті — це ті, хто читає, і ви теж.</p>
+		<p>З цієї сторінки набрано всі інші. Коли щось змінюється, воно змінюється і тут.</p>
+	</div>
+
+	<section class="block" aria-label="Палітра">
+		<h2>Палітра</h2>
+		<div class="prose"><p>Бавовна — це папір, чорнило — слова. Акцент для посилань, крапки після привітання і всього, на що наведено курсор чи фокус. Приглушений для нотаток на берегах, межа — це волосна лінія, а картка лежить під кодом і цитатами.</p></div>
+		<ul class="swatches">
+			<li><span class="swatch" style="background:#f6f1e5"></span>бавовна <code>#f6f1e5</code></li>
+			<li><span class="swatch" style="background:#23201a"></span>чорнило <code>#23201a</code></li>
+			<li><span class="swatch" style="background:#b8420f"></span>акцент <code>#b8420f</code></li>
+			<li><span class="swatch" style="background:#6f6758"></span>приглушений <code>#6f6758</code></li>
+			<li><span class="swatch" style="background:#ddd4bf"></span>межа <code>#ddd4bf</code></li>
+			<li><span class="swatch" style="background:#efe8d6"></span>картка <code>#efe8d6</code></li>
+		</ul>
+	</section>
+
+	<section class="block" aria-label="Шрифти">
+		<h2>Шрифти</h2>
+		<div class="prose"><p>Caslon для слів, звичайний шрифт американських колоній. Його курсив для наголосу і для всього, що написано поруч із текстом, як-от дата чи категорія. Atkinson Hyperlegible для заголовків, навігації та елементів керування. Капітелі немає, бо в цій версії Caslon її немає. Цифри в тексті мінускульні. Моноширинний шрифт для коду і для цифр у переліку дописів. Кирилиці в обох шрифтах немає, тож український текст набрано шрифтами системи.</p></div>
+		<div class="specimen">
+			<p class="spec-note">Atkinson Hyperlegible</p>
+			<p class="spec-sans">Hamburgevons 0O 1lI 5S 8B</p>
+			<p class="spec-note">Libre Caslon Text</p>
+			<p class="spec-serif">The five boxing wizards jump quickly, 1234567890.</p>
+			<p class="spec-note">Libre Caslon Text, курсив</p>
+			<p class="spec-italic">Rochester NY, March 2017, a note in the margin.</p>
+			<p class="spec-note">Моноширинний</p>
+			<p class="spec-mono">--lh: 1.75rem; skewY(-1.1deg); presence.js</p>
+		</div>
+	</section>
+
+	<section class="block" aria-label="Ритм">
+		<h2>Ритм</h2>
+		<p class="spec-mono">1.75rem type &middot; 0.618 1 1.618 2.618 space</p>
+		<div class="prose">
+			<p>Кожен рядок заввишки 1.75rem. Відстань між елементами — це той самий рядок, помножений на золотий перетин, тож сторінка складається з рядів однієї одиниці від шапки до підпису.</p>
+			<ul>
+				<li>Заголовок допису, стежка назад і нотатка про присутніх стоять на одній базовій лінії.</li>
+				<li>Ніщо в рядку не змінює його висоти. Слово коду набрано з <code>line-height: 1</code>.</li>
+				<li>Категорії пишуться поруч із назвою, курсивом, ніколи в рамці.</li>
+				<li>Текст статті займає колонку 36rem, близько сімдесяти знаків, із переносами. Зображення і код зберігають ширину сторінки.</li>
+				<li>Цитата виступає за цю колонку на одну одиницю з кожного боку.</li>
+				<li>У стрічці рядки одного запису стоять ближче, ніж два записи, а кожен день починається на пів одиниці нижче.</li>
+			</ul>
+		</div>
+	</section>
+
+	<section class="block" aria-label="Рух">
+		<h2>Рух</h2>
+		<p class="spec-mono">180ms hover &middot; 220ms slip &middot; 300ms title</p>
+		<div class="prose">
+			<ul>
+				<li>Посилання чи знак під курсором набуває акцентного кольору за 180ms.</li>
+				<li>Колофон, визначник і список регіонів — це папірці. Кожен з’являється за 220ms.</li>
+				<li>Заголовок допису переходить між головною сторінкою і дописом за 300ms.</li>
+				<li>Знак проєкту рухається лише тоді, коли на його рядок наведено курсор чи фокус.</li>
+				<li>Якщо ввімкнено зменшення руху, знаки, папірці й заголовки не рухаються.</li>
+			</ul>
+		</div>
+	</section>
+
+	<section class="block" aria-label="Компоненти">
+		<h2>Компоненти</h2>
+		<div class="prose"><p>Деталі, які сайт малює сам. Частина з них про присутність: дріт, на якому сидять птахи, і позначка, яка каже, хто в кімнаті. Решта — це стежка назад, логотип, знак проєкту, фавікон, який сіріє, коли ви відвертаєтеся, камера для Рочестера і дрібний набір: категорія, слово коду, мітка GitHub.</p></div>
+		<ul class="components">
+			<li>
+				<div class="stage" aria-hidden="true">
+					<span class="demo-wire"><span class="wire-bird" style="left:50%" data-species="0"></span></span>
+				</div>
+				<div>
+					<h3>Дріт <span class="tag">присутність</span></h3>
+				</div>
+			</li>
+			<li>
+				<div class="stage" aria-hidden="true">
+					<span class="demo-chip"><span class="presence-dot"></span> тут лише ви</span>
+				</div>
+				<div>
+					<h3>Позначка присутніх <span class="tag">присутність</span></h3>
+				</div>
+			</li>
+			<li>
+				<div class="stage" aria-hidden="true">
+					<span class="crumb-back">&larr; назад</span>
+				</div>
+				<div>
+					<h3>Стежка назад <span class="tag">навігація</span></h3>
+				</div>
+			</li>
+			<li>
+				<div class="stage">
+					<a class="site-name" href="/uk/" tabindex="-1" aria-label="Зразок логотипа">
+						<svg class="site-mark" viewBox="0 0 600 600" aria-hidden="true">
+							<rect x="350" y="250" /><rect x="50" y="350" /><rect x="50" y="450" /><rect x="150" y="450" /><rect x="250" y="450" /><rect x="250" y="350" /><rect x="250" y="250" /><rect x="250" y="150" /><rect x="250" y="50" /><rect x="350" y="50" /><rect x="450" y="50" />
+						</svg>
+					</a>
+				</div>
+				<div>
+					<h3>Логотип <span class="tag">айдентика</span></h3>
+				</div>
+			</li>
+			<li>
+				<div class="stage" aria-hidden="true">
+					<svg viewBox="1 1 38 38" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter" class="work-mark-svg mark-maze"><path d="M8,2 H38 V38"/><path d="M32,38 H2 V2"/><path d="M14,2 V14 H26"/><path d="M26,8 H32 V26 H20 V20"/><path d="M2,20 H14 V32"/><path d="M8,26 V32"/><path d="M20,32 H26 V38"/><path d="M8,8 V14"/><path class="mark-trace" d="M5,2 V17 H17 V29 H35 V38" pathLength="1" stroke-linecap="butt"/></svg>
+				</div>
+				<div>
+					<h3>Знак проєкту <span class="tag">зараз</span></h3>
+				</div>
+			</li>
+			<li>
+				<div class="stage">
+					<button class="camera" aria-label="Зробити фото" title="Скажіть «сир»"><span class="camera-lens"></span></button><span class="cheese" aria-hidden="true">СИР!</span>
+				</div>
+				<div>
+					<h3>Камера <span class="tag">Рочестер</span></h3>
+				</div>
+			</li>
+			<li>
+				<div class="stage" aria-hidden="true">
+					<img src="/assets/images/mark.svg" width="20" height="20" alt=""> <img src="/assets/images/mark-away.svg" width="20" height="20" alt="">
+				</div>
+				<div>
+					<h3>Фавікон <span class="tag">браузер</span></h3>
+				</div>
+			</li>
+			<li>
+				<div class="stage" aria-hidden="true">
+					<span class="tag">присутність</span>
+				</div>
+				<div>
+					<h3>Категорія <span class="tag">таксономія</span></h3>
+				</div>
+			</li>
+			<li>
+				<div class="stage" aria-hidden="true">
+					<code>--lh</code>
+				</div>
+				<div>
+					<h3>Слово коду <span class="tag">текст</span></h3>
+				</div>
+			</li>
+			<li>
+				<div class="stage" aria-hidden="true">
+					{% include label.html name="[Area] CLI" color="FEF298" %}
+				</div>
+				<div>
+					<h3>Мітка GitHub <span class="tag">дописи</span></h3>
+				</div>
+			</li>
+		</ul>
+	</section>
+
+</div>

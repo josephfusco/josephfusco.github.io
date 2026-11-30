@@ -1,0 +1,66 @@
+{%- include lang.html -%}
+<div class="wrap">
+	<section class="hero">
+		{% if lang == 'uk' %}
+		<h1>Привіт, я Джо<span class="flame">.</span></h1>
+		<p class="lede">Я роблю внесок у <strong>ядро&nbsp;WordPress</strong> за підтримки <strong>WP&nbsp;Engine</strong>. <br><strong>Публікувати</strong> має бути вільно кожному. Як і звертатися до <strong>суду</strong>.</p>
+		{% else %}
+		<h1>Hello, I&rsquo;m Joe<span class="flame">.</span></h1>
+		<p class="lede">I contribute to <strong>WordPress&nbsp;Core</strong>, sponsored by <strong>WP&nbsp;Engine</strong>. <br><strong>Publishing</strong> should be open to everyone. So should <strong>the courts</strong>.</p>
+		{% endif %}
+	</section>
+
+
+	<section class="block" id="writing" aria-label="{{ t.writing }}">
+		<h2>{{ t.writing }}</h2>
+		{% comment %}the newest few; the whole record is the writing index{% endcomment %}
+		{% assign recent = posts | slice: 0, 4 %}
+		{% assign by_year = recent | group_by_exp: "post", "post.date | date: '%Y'" %}
+		{% for year in by_year %}
+		<ul class="posts posts-year">
+			<li class="posts-year-label"><time datetime="{{ year.name }}">{{ year.name }}</time></li>
+			{% for post in year.items %}
+			<li>
+				<a href="{{ post.url | relative_url }}" style="view-transition-name: vt-{{ post.url | slugify }}; view-transition-class: post">{{ post.title | smartify }}</a>
+				<time datetime="{{ post.date | date_to_xmlschema }}">{% include date.html d=post.date %}</time>
+			</li>
+			{% endfor %}
+		</ul>
+		{% endfor %}
+		<p class="lately-note more-note"><a href="{{ base | append: '/writing/' | relative_url }}">{{ t.all_posts | replace: '%n', posts.size }}</a></p>
+	</section>
+
+	<section class="block" aria-label="{{ t.current_work }}">
+		<h2>{{ t.now }}</h2>
+		<ul class="work">
+{% include projects.html limit=3 %}
+		</ul>
+		<p class="lately-note more-note"><a href="{{ base | append: '/projects/' | relative_url }}">{{ t.all_projects }}</a></p>
+	</section>
+
+	<section class="block lately-block" aria-label="{{ t.lately }}">
+		<h2>{{ t.lately }}</h2>
+		<ul class="posts lately" data-lately aria-busy="true">
+			{% comment %}the skeleton is the feed's own shape, in the feed's own elements: a day, then what happened that day{% endcomment %}
+			{% for i in (1..6) %}
+			<li class="lately-day lately-skeleton" aria-hidden="true"><time><span class="bone bone-date"></span></time></li>
+			<li class="lately-skeleton" aria-hidden="true"><span class="lately-line"><span class="bone bone-line"></span>{% assign odd = i | modulo: 2 %}{% if odd == 1 %}<br><span class="bone bone-line bone-short"></span>{% endif %}</span></li>
+			{% endfor %}
+		</ul>
+		<noscript>
+			<ul class="posts lately">
+				{% for it in site.data.wp.activity limit: 12 %}
+				<li>
+					<time datetime="{{ it.date }}">{% include date.html d=it.date %}</time>
+					<span class="lately-line"><a href="{{ it.url }}">{{ it.subject | default: it.what }}</a>{% if it.subject != '' and it.what != it.subject %} <span class="lately-what">{{ it.what | downcase }}</span>{% endif %}</span>
+				</li>
+				{% endfor %}
+			</ul>
+			<style>[data-lately] { display: none; }</style>
+		</noscript>
+		<script type="application/json" id="lately-fallback">{{ site.data.wp.activity | jsonify }}</script>
+		<p class="lately-note">{% if lang == 'uk' %}Зі <a href="https://profiles.wordpress.org/joefusco/">стрічки активності WordPress.org</a>.{% else %}From the <a href="https://profiles.wordpress.org/joefusco/">WordPress.org activity feed</a>.{% endif %}</p>
+	</section>
+
+</div>
+<script src="{{ '/assets/js/lately.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

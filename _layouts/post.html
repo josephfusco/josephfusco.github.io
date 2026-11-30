@@ -1,23 +1,24 @@
+{%- include lang.html -%}
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: page.lang | default: 'en' }}">
 {% include head.html %}
 <body>
-	<a class="skip-link" href="#main">Skip to content</a>
+	<a class="skip-link" href="#main">{{ t.skip }}</a>
 	<div class="read-progress" aria-hidden="true"></div>
 	{% include header.html %}
-	<main id="main" aria-label="Content">
+	<main id="main" aria-label="{{ t.content }}">
 		<div class="wrap">
 			<article class="prose">
 				{% include crumbs.html %}
 				<h1 style="view-transition-name: vt-{{ page.url | slugify }}; view-transition-class: post">{{ page.title | smartify }}</h1>
 				<p class="meta">
 					{% comment %}last_modified_at is the key the feed and the sitemap already read{% endcomment %}
-					<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>, {% if page.last_modified_at %}updated <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%-d %B %Y" }}</time>, {% endif %}{% include minutes.html html=content %} min read
+					<time datetime="{{ page.date | date_to_xmlschema }}">{% include date.html d=page.date form='long' %}</time>, {% if page.last_modified_at %}{{ t.updated }} <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{% include date.html d=page.last_modified_at form='long' %}</time>, {% endif %}{% include minutes.html html=content %} {{ t.min_read }}
 				</p>
 				{{ content }}
 			</article>
 
-			<nav class="post-nav" aria-label="Post navigation">
+			<nav class="post-nav" aria-label="{{ t.post_nav }}">
 				<span class="post-nav-prev">{% if page.previous %}<a rel="prev" href="{{ page.previous.url | relative_url }}"><span class="post-nav-arrow">&larr;</span><span class="post-nav-title">{{ page.previous.title | smartify }}</span></a>{% endif %}</span>
 				<span class="post-nav-next">{% if page.next %}<a rel="next" href="{{ page.next.url | relative_url }}"><span class="post-nav-title">{{ page.next.title | smartify }}</span><span class="post-nav-arrow">&rarr;</span></a>{% endif %}</span>
 			</nav>

@@ -1,0 +1,99 @@
+# The words the layouts say, in each language the site is written in.
+# A page's language is its `lang`; pages under uk/ and posts in _uk/ are `uk`.
+
+en:
+  role: OSS and access to justice
+  description: Joe Fusco contributes to WordPress Core, sponsored by WP Engine, and cares about access to justice.
+  skip: Skip to content
+  content: Content
+  home: Home
+  home_label: home
+  nav_label: Main
+  about: About
+  projects: Projects
+  writing: Writing
+  alone: just you here
+  region_label: Flock region
+  regions:
+    nae: North America, East
+    nac: North America, Central
+    naw: North America, West
+    mx: Mexico and Central America
+    eu: Europe
+    as: Asia
+    af: Africa
+    oc: Oceania
+    sa: South America
+  field_guide: field guide
+  legend_label: The field guide, one entry per species
+  design: design
+  colophon: colophon
+  colophon_title: Colophon
+  crafted: Crafted in Rochester, New York.
+  photo: Take a photo
+  cheese_title: Say cheese
+  cheese: CHEESE!
+  updated: updated
+  min_read: min read
+  min: min
+  post_nav: Post navigation
+  now: Now
+  current_work: Current work
+  all_posts: All %n posts
+  all_projects: All projects
+  lately: Lately in WordPress
+  count: "%n posts, %a to %z."
+  by_year: By year
+  by_subject: By subject
+  other_lang: uk
+  other_name: Українською
+
+uk:
+  role: відкритий код і доступ до правосуддя
+  description: Джо Фуско робить внесок у ядро WordPress за підтримки WP Engine і вболіває за доступ до правосуддя.
+  skip: Перейти до вмісту
+  content: Вміст
+  home: Головна
+  home_label: на головну
+  nav_label: Головне меню
+  about: Про мене
+  projects: Проєкти
+  writing: Дописи
+  alone: тут лише ви
+  region_label: Регіон зграї
+  regions:
+    nae: Північна Америка, схід
+    nac: Північна Америка, центр
+    naw: Північна Америка, захід
+    mx: Мексика і Центральна Америка
+    eu: Європа
+    as: Азія
+    af: Африка
+    oc: Океанія
+    sa: Південна Америка
+  field_guide: визначник
+  legend_label: Визначник птахів, один запис на вид
+  design: дизайн
+  colophon: колофон
+  colophon_title: Колофон
+  crafted: Зроблено в Рочестері, штат Нью-Йорк.
+  photo: Зробити фото
+  cheese_title: Скажіть «сир»
+  cheese: СИР!
+  updated: оновлено
+  min_read: хв читання
+  min: хв
+  post_nav: Навігація між дописами
+  now: Зараз
+  current_work: Поточна робота
+  all_posts: Усі дописи (%n)
+  all_projects: Усі проєкти
+  lately: Останнє у WordPress
+  count: "Дописів: %n, з %a до %z."
+  by_year: За роками
+  by_subject: За темами
+  other_lang: en
+  other_name: English
+  months: [січня, лютого, березня, квітня, травня, червня, липня, серпня, вересня, жовтня, листопада, грудня]
+  # as the browser abbreviates them, so the dates the scripts write match
+  months_short: [січ., лют., бер., квіт., трав., черв., лип., серп., вер., жовт., лист., груд.]

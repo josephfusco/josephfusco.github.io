@@ -4,6 +4,8 @@
    fraction of a degree. The explorer at /moon/ does it properly. */
 (function () {
   var R = Math.PI / 180;
+  /* the phase is named in the page's language */
+  var UK = typeof document !== 'undefined' && document.documentElement.lang === 'uk';
   /* degrees the Moon stands east of the Sun: 0 new, 90 first quarter, 180 full */
   function elongation(ms) {
     var T = (ms / 86400000 - 10957.5) / 36525;
@@ -19,8 +21,8 @@
   }
   /* the four named instants hold for about half a day either side */
   function name(e) {
-    var marks = ['new moon', 'first quarter', 'full moon', 'last quarter'];
-    var between = ['waxing crescent', 'waxing gibbous', 'waning gibbous', 'waning crescent'];
+    var marks = UK ? ['молодик', 'перша чверть', 'повня', 'остання чверть'] : ['new moon', 'first quarter', 'full moon', 'last quarter'];
+    var between = UK ? ['зростаючий серп', 'зростаючий місяць', 'спадаючий місяць', 'спадаючий серп'] : ['waxing crescent', 'waxing gibbous', 'waning gibbous', 'waning crescent'];
     for (var k = 0; k < 4; k++) if (Math.abs(((e - k * 90 + 540) % 360) - 180) <= 6) return marks[k];
     return between[Math.floor(e / 90)];
   }
@@ -37,7 +39,7 @@
       var path = el.querySelector('.moon-shade'), words = el.querySelector('[data-moon-phase]');
       if (path) { path.setAttribute('d', s.d); path.setAttribute('transform', 'translate(6 6)' + (s.flip ? ' scale(-1 1)' : '')); }
       if (words) words.textContent = name(e);
-      el.setAttribute('aria-label', 'The Moon now: ' + name(e) + '. Open the Moon explorer');
+      el.setAttribute('aria-label', UK ? 'Місяць зараз: ' + name(e) + '. Відкрити дослідник Місяця' : 'The Moon now: ' + name(e) + '. Open the Moon explorer');
     });
   }
   if (typeof module !== 'undefined') { module.exports = { elongation: elongation, name: name }; return; }

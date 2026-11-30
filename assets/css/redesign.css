@@ -979,7 +979,7 @@ body { line-height: var(--lh); overflow-x: clip; }
     margin-right: calc(-1 * (17rem + 1.75rem + 1.25rem));
     padding-right: calc(17rem + 1.75rem + 1.25rem);
   }
-  body.index section.block[aria-label*="Lately"] {
+  body.index section.block.lately-block {
     position: absolute;
     /* the hero's height, so Lately starts on Now's line */
     top: calc(var(--space-l) + var(--lh) * 4 + var(--space-m) + var(--space-m) + 2.625rem);
@@ -990,24 +990,24 @@ body { line-height: var(--lh); overflow-x: clip; }
   }
   /* a feed reads small and quiet: the date runs with the line, not
      above it, and nothing here competes with the work beside it */
-  :is(body.index section.block[aria-label*="Lately"], .by-subject) .lately-line,
-  :is(body.index section.block[aria-label*="Lately"], .by-subject) .posts :is(time, .term) { font-size: 0.75rem; }
-  :is(body.index section.block[aria-label*="Lately"], .by-subject) .lately li { padding: 0; margin: 0; }
+  :is(body.index section.block.lately-block, .by-subject) .lately-line,
+  :is(body.index section.block.lately-block, .by-subject) .posts :is(time, .term) { font-size: 0.75rem; }
+  :is(body.index section.block.lately-block, .by-subject) .lately li { padding: 0; margin: 0; }
   /* the day stands over its entries; the entries step in under it */
-  :is(body.index section.block[aria-label*="Lately"], .by-subject) .posts :is(time, .term) {
+  :is(body.index section.block.lately-block, .by-subject) .posts :is(time, .term) {
     position: static;
     float: none;
     margin: 0;
   }
-  :is(body.index section.block[aria-label*="Lately"], .by-subject) .lately li.lately-day:not(:first-child) { padding-top: 0.4375rem; }
+  :is(body.index section.block.lately-block, .by-subject) .lately li.lately-day:not(:first-child) { padding-top: 0.4375rem; }
   /* a wrapped title stays one entry: its lines sit close, entries sit apart.
      The space is the row's, not the line's: padding on a clamped box
      lets the top of the hidden third line show through it. */
-  :is(body.index section.block[aria-label*="Lately"], .by-subject) .lately li:not(.lately-day) {
+  :is(body.index section.block.lately-block, .by-subject) .lately li:not(.lately-day) {
     padding: 0.25rem 0 0.25rem 0.875rem;
   }
-  :is(body.index section.block[aria-label*="Lately"], .by-subject) .lately-line { line-height: 1.45; }
-  :is(body.index section.block[aria-label*="Lately"], .by-subject) .lately-note { font-size: 0.6875rem; }
+  :is(body.index section.block.lately-block, .by-subject) .lately-line { line-height: 1.45; }
+  :is(body.index section.block.lately-block, .by-subject) .lately-note { font-size: 0.6875rem; }
 }
 
 /* Lately is a log, not writing: one line an entry, a size down, and the
@@ -1072,7 +1072,7 @@ body { line-height: var(--lh); overflow-x: clip; }
 
 /* Sections: primary get φ spacing, secondary recede */
 section.block { padding: var(--space-m) 0 var(--space-s); }
-section.block[aria-label*="Lately"],
+section.block.lately-block,
 section.block[aria-label*="writing"] {
   padding: var(--space-s) 0 var(--space-xs);
 }
@@ -2603,3 +2603,26 @@ body.design { font-variant-numeric: lining-nums; }
 /* on the narrowest phones the only sky is the gap beside the mark */
 @media (max-width: 360px) { .sky-moon { left: 3.5rem; padding: 0.4rem; margin-left: -0.4rem; } }
 @media print { .sky-moon { display: none; } }
+
+/* The Ukrainian nav is three longer words. On the narrowest phones the
+   links draw closer so the masthead stays one line. */
+@media (max-width: 360px) {
+  :lang(uk) .site-nav a { margin-left: 0.5rem; font-size: 0.9375rem; }
+}
+@media (max-width: 339px) {
+  :lang(uk) .site-nav a { margin-left: 0.4rem; font-size: 0.875rem; }
+}
+/* and the Moon keeps to the gap beside the mark sooner, since the longer nav reaches further into the sky */
+@media (max-width: 480px) { :lang(uk) .sky-moon { left: 3.5rem; padding: 0.4rem; margin-left: -0.4rem; } }
+
+/* A page with little on it, marked brief: the 404, the wire. It is one
+   screen, not a letter: the footer rests at the foot of the window and
+   is not signed, so nothing waits below the fold. The class is on the
+   body, so it holds when riff.js brings the page in under a player. */
+body.brief { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
+body.brief main { flex: 1 0 auto; }
+body.brief .site-footer { margin-top: 0; }
+body.brief .letter-close address { display: none; }
+body.brief .footer-tools { margin-top: 0; }
+body.brief .watch { min-height: 0; flex: 1; }
+body.wire.brief main { display: flex; flex-direction: column; }

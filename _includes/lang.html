@@ -1,0 +1,23 @@
+{%- comment -%}
+Which language this page is in, and what follows from it.
+  lang:  en or uk
+  t:     the layout's words in that language, from _data/strings.yml
+  base:  what the language puts before a path: nothing, or /uk
+  home:  the front page in this language
+  posts: the posts in this language, newest first
+  twin:  the same page in the other language, if it has been written
+{%- endcomment -%}
+{%- assign lang = page.lang | default: 'en' -%}
+{%- assign t = site.data.strings[lang] -%}
+{%- if lang == 'uk' -%}
+{%- assign base = '/uk' -%}
+{%- assign posts = site.uk | sort: 'date' | reverse -%}
+{%- assign other = page.url | remove_first: '/uk' -%}
+{%- else -%}
+{%- assign base = '' -%}
+{%- assign posts = site.posts -%}
+{%- assign other = '/uk' | append: page.url -%}
+{%- endif -%}
+{%- assign home = base | append: '/' -%}
+{%- assign twin = site.pages | where: 'url', other | first -%}
+{%- unless twin -%}{%- assign twin = site.documents | where: 'url', other | first -%}{%- endunless -%}

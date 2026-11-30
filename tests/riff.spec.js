@@ -110,6 +110,8 @@ test('while the player holds a queue a link changes the page without loading one
   await expect(nav.getByRole('link', { name: 'About' })).toHaveAttribute('aria-current', 'page');
   await expect(nav.getByRole('link', { name: 'Projects' })).not.toHaveAttribute('aria-current', /.*/);
   await expect(page.locator('[data-riff-tracks]')).toHaveCount(0);
+  // the footer stayed, and its link to the other language follows the page
+  await expect(page.locator('.footer-tools a[rel="alternate"]')).toHaveAttribute('href', '/uk/about/');
   // the same document, and the player still holding its track
   expect(await page.evaluate(() => window.same)).toBe(true);
   expect(await page.evaluate(() => window.riff.current().title)).toBe('Joy to the World');

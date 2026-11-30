@@ -1,23 +1,26 @@
+{%- include lang.html -%}
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 
-	<title>{% if page.title %}{{ page.title | escape }} | {{ site.name }}{% else %}{{ site.name }} | {{ site.role }}{% endif %}</title>
-	<meta name="description" content="{{ page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+	<title>{% if page.title %}{{ page.title | escape }} | {{ site.name }}{% else %}{{ site.name }} | {{ t.role }}{% endif %}</title>
+	<meta name="description" content="{{ page.description | default: page.excerpt | default: t.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
 
 	<link rel="preload" href="{{ '/assets/fonts/LibreCaslonText.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 	<link rel="preload" href="{{ '/assets/fonts/LibreCaslonText-Italic.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 	<link rel="preload" href="{{ '/assets/fonts/AtkinsonHyperlegible-Bold.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 	<link rel="stylesheet" href="{{ '/assets/css/redesign.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 	<link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
-	<link rel="author" href="{{ '/humans.txt' | relative_url }}">
+	{% if twin %}<link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | replace:'index.html','' | absolute_url }}">
+	<link rel="alternate" hreflang="{{ t.other_lang }}" href="{{ twin.url | absolute_url }}">
+	{% endif %}<link rel="author" href="{{ '/humans.txt' | relative_url }}">
 	<link rel="icon" type="image/svg+xml" href="{{ '/assets/images/mark.svg' | relative_url }}">
 	<link rel="shortcut icon" type="image/icon" href="/favicon.ico?v=2">
 	<meta name="theme-color" content="#f6f1e5">
 
 	<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
-	<meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.name }} | {{ site.role }}{% endif %}">
-	<meta property="og:description" content="{{ page.description | default: page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+	<meta property="og:title" content="{% if page.title %}{{ page.title | escape }}{% else %}{{ site.name }} | {{ t.role }}{% endif %}">
+	<meta property="og:description" content="{{ page.description | default: page.excerpt | default: t.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
 	<meta property="og:url" content="{{ page.url | replace:'index.html','' | absolute_url }}">
 	<meta property="og:image" content="{{ '/assets/images/og.png' | absolute_url }}">
 	<meta property="og:image:width" content="1200">
@@ -26,7 +29,7 @@
 
 	<link type="application/atom+xml" rel="alternate" href="{{ '/feed.xml' | absolute_url }}" title="{{ site.name }}">
 
-	{% if page.url == '/' or page.url == '/about/' %}
+	{% assign about = base | append: '/about/' %}{% if page.url == home or page.url == about %}
 	<script type="application/ld+json">
 	{
 		"@context": "https://schema.org",
@@ -37,7 +40,7 @@
 		"url": {{ site.url | jsonify }},
 		"image": {{ '/assets/images/joe.jpg' | absolute_url | jsonify }},
 		"email": {{ site.email | jsonify }},
-		"description": {{ site.description | jsonify }},
+		"description": {{ t.description | jsonify }},
 		"worksFor": { "@type": "Organization", "name": "WP Engine", "url": "https://wpengine.com" },
 		"address": { "@type": "PostalAddress", "addressLocality": "Rochester", "addressRegion": "NY", "addressCountry": "US" },
 		"sameAs": {{ site.accounts | map: 'url' | jsonify }}
@@ -62,7 +65,7 @@
 		"mainEntityOfPage": {{ canonical | jsonify }},
 		"datePublished": {{ page.date | date_to_xmlschema | jsonify }},
 		"dateModified": {{ modified | date_to_xmlschema | jsonify }},
-		"inLanguage": {{ site.lang | default: 'en' | jsonify }},
+		"inLanguage": {{ lang | jsonify }},
 		"keywords": {{ page.tags | jsonify }},
 		"author": { "@type": "Person", "@id": {{ site.url | append: '/#person' | jsonify }}, "name": {{ site.name | jsonify }}, "url": {{ site.url | jsonify }} }{% if page.citations %},
 		"citation": [{% for work in page.citations %}
