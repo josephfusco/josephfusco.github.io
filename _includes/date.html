@@ -1,0 +1,12 @@
+{%- comment -%}
+A date, in the page's language.
+  d:    the date
+  form: long for "18 November 2026", otherwise "Nov 18"
+Ukrainian names the month in the genitive and puts the day first.
+{%- endcomment -%}
+{%- if lang == 'uk' -%}
+{%- assign month = include.d | date: '%-m' | minus: 1 -%}
+{%- if include.form == 'long' -%}{{ include.d | date: '%-d' }} {{ t.months[month] }} {{ include.d | date: '%Y' }}
+{%- else -%}{{ include.d | date: '%-d' }} {{ t.months_short[month] }}{%- endif -%}
+{%- elsif include.form == 'long' -%}{{ include.d | date: '%-d %B %Y' }}
+{%- else -%}{{ include.d | date: '%b %-d' }}{%- endif -%}

@@ -84,7 +84,7 @@
     groups.slice(0, 12).forEach(function (g) {
       var l = g.first;
       var d = l.date ? new Date(l.date + 'T00:00:00') : null;
-      var label = d && !isNaN(d) ? d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }) : '';
+      var label = d && !isNaN(d) ? d.toLocaleDateString(document.documentElement.lang === 'uk' ? 'uk' : 'en-US', { month: 'short', day: 'numeric' }) : '';
       /* the day is written once, the way the archive writes a year once */
       if (label && label !== day) {
         day = label;

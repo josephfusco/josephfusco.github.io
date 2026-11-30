@@ -18,6 +18,8 @@ The album under RiffPress plays in Riff's own player, at the foot of the page. `
 
 A source cited in a post is linked where it is mentioned, followed by its Wayback Machine snapshot: `[title](url) ([archived](https://web.archive.org/web/…))`.
 
+The site is also in Ukrainian, under `/uk/`. A page's translation is the same file in `uk/`, and a post's is the same filename in `_uk/`, each with `/uk` before its permalink. The words the layouts say are in `_data/strings.yml`; a project's Ukrainian sits beside its English in `_includes/projects.html`. A page links to its translation when one has been written.
+
 # Tests
 
 ```sh

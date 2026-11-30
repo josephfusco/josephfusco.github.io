@@ -103,6 +103,24 @@ portfolio:
     url: https://github.com/josephfusco/condensed-bootstrap-grid/
     imageFileName: condensed-bootstrap-grid.svg
 
+# The Ukrainian edition: its pages are in uk/, its posts in _uk/
+
+collections:
+  uk:
+    output: true
+
+defaults:
+  - scope:
+      path: uk
+    values:
+      lang: uk
+  - scope:
+      path: ""
+      type: uk
+    values:
+      lang: uk
+      layout: post
+
 # Markdown settings
 
 markdown: kramdown

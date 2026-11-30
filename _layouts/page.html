@@ -1,10 +1,11 @@
+{%- include lang.html -%}
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: page.lang | default: 'en' }}">
 {% include head.html %}
 <body>
-	<a class="skip-link" href="#main">Skip to content</a>
+	<a class="skip-link" href="#main">{{ t.skip }}</a>
 	{% include header.html %}
-	<main id="main" aria-label="Content">
+	<main id="main" aria-label="{{ t.content }}">
 		<div class="wrap">
 			<article class="prose">
 				{% include crumbs.html %}

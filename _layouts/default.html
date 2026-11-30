@@ -1,3 +1,4 @@
+{%- include lang.html -%}
 <!DOCTYPE html>
 <!--
 
@@ -13,11 +14,11 @@
 -->
 <html lang="{{ site.lang | default: page.lang | default: 'en' }}">
 {% include head.html %}
-<body class="{{ page.path | remove: '.html' }}">
-	<a class="skip-link" href="#main">Skip to content</a>
+<body class="{% if lang == 'en' %}{{ page.path | remove: '.html' }}{% else %}{{ page.path | split: '/' | last | remove: '.html' }}{% endif %}{% if page.brief %} brief{% endif %}">
+	<a class="skip-link" href="#main">{{ t.skip }}</a>
 	{% include header.html %}
-	<main id="main" aria-label="Content">
-		{% unless page.url == '/' %}<div class="wrap crumb-rail">{% include crumbs.html %}</div>{% endunless %}
+	<main id="main" aria-label="{{ t.content }}">
+		{% unless page.url == home %}<div class="wrap crumb-rail">{% include crumbs.html %}</div>{% endunless %}
 		{{ content }}
 	</main>
 	{% include footer.html %}

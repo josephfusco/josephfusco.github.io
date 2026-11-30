@@ -51,7 +51,7 @@
              opens without a player. */
           var end = holder.content.querySelector('.riff-bar-end');
           if (end) {
-            end.insertAdjacentHTML('beforeend', '<button type="button" class="riff-btn riff-close-player" data-riff-action="dismiss" aria-label="Close player">' +
+            end.insertAdjacentHTML('beforeend', '<button type="button" class="riff-btn riff-close-player" data-riff-action="dismiss" aria-label="' + (document.documentElement.lang === 'uk' ? 'Закрити програвач' : 'Close player') + '">' +
               '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6.75 6.75L17.25 17.25M17.25 6.75L6.75 17.25"/></svg></button>');
           }
           document.body.appendChild(holder.content);
@@ -101,9 +101,13 @@
     return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2);
   }
 
+  var UK = document.documentElement.lang === 'uk';
+  var PLAY = UK ? 'Відтворити ' : 'Play ';
+  var PAUSE = UK ? 'Призупинити ' : 'Pause ';
+
   function render() {
     list.innerHTML = tracks.map(function (t, i) {
-      return '<li><button type="button" data-riff-play="' + i + '" aria-pressed="false" aria-label="Play ' + esc(title(t)) + '">' +
+      return '<li><button type="button" data-riff-play="' + i + '" aria-pressed="false" aria-label="' + PLAY + esc(title(t)) + '">' +
         '<span class="riff-mark" aria-hidden="true">' + (i + 1) + '</span>' + esc(title(t)) + '</button>' +
         '<time datetime="PT' + Math.round(t.duration || 0) + 'S">' + clock(t.duration) + '</time></li>';
     }).join('');
@@ -125,7 +129,7 @@
       if (i === on) button.parentNode.setAttribute('aria-current', 'true');
       else button.parentNode.removeAttribute('aria-current');
       button.setAttribute('aria-pressed', i === on && playing ? 'true' : 'false');
-      button.setAttribute('aria-label', (i === on && playing ? 'Pause ' : 'Play ') + title(tracks[i]));
+      button.setAttribute('aria-label', (i === on && playing ? PAUSE : PLAY) + title(tracks[i]));
     });
   }
   ['ready', 'track', 'play', 'pause', 'ended', 'queue'].forEach(function (name) {
@@ -190,6 +194,7 @@
   /* what stays, and still says which page this is */
   var CURRENT = '.site-nav a, .footer-tools a';
   var HEAD = ['link[rel="canonical"]', 'meta[name="description"]'];
+  var TWIN = '.footer-tools a[rel="alternate"]';
 
   function holding() {
     return !!(window.riff && window.riff.current());
@@ -235,6 +240,15 @@
       var ours = document.head.querySelector(sel);
       if (theirs && ours) ours.replaceWith(document.importNode(theirs, true));
     });
+    /* the link to this page in the other language follows the page, and goes where there is no such page */
+    var twin = document.querySelector(TWIN);
+    var theirTwin = next.querySelector(TWIN);
+    if (twin && theirTwin) twin.setAttribute('href', theirTwin.getAttribute('href'));
+    else if (twin) twin.remove();
+    else if (theirTwin) {
+      var before = document.querySelector('.footer-tools a');
+      if (before) before.after(document.importNode(theirTwin, true));
+    }
     var theirs = next.querySelectorAll(CURRENT);
     [].forEach.call(document.querySelectorAll(CURRENT), function (a, i) {
       if (theirs[i] && theirs[i].hasAttribute('aria-current')) a.setAttribute('aria-current', 'page');
@@ -271,6 +285,8 @@
   function go(href) {
     var url = new URL(href, location.href);
     if (!main || !holding() || url.origin !== location.origin || document.querySelector(LOADED)) return false;
+    /* the masthead and the footer stay, and they are in one language: a page in the other loads whole */
+    if (/^\/uk(\/|$)/.test(url.pathname) !== /^\/uk(\/|$)/.test(location.pathname)) return false;
     /* from here on the scroll is kept by hand, for the way back */
     history.scrollRestoration = 'manual';
     history.replaceState({ y: scrollY }, '');

@@ -1297,9 +1297,11 @@
   });
 
   function updateCount() {
+    /* the Ukrainian is worded so no count needs its own ending */
+    var UK = document.documentElement.lang === 'uk';
     if (invisible) {
       document.querySelectorAll('[data-presence-count]').forEach(function (el) {
-        el.textContent = 'invisible, honoring your browser privacy signal';
+        el.textContent = UK ? 'невидимо, з поваги до сигналу приватності вашого браузера' : 'invisible, honoring your browser privacy signal';
       });
       return;
     }
@@ -1312,13 +1314,13 @@
     for (var k in ownTabs) if (!peers.has(isNaN(+k) ? k : +k)) ownElsewhere++;
     var tabs = 1 + ownHere + ownElsewhere;
     var elsewhere = Math.max(0, censusTotal - 1 - n - ownHere - ownElsewhere);
-    var label = n
-      ? n + ' other' + (n > 1 ? 's' : '') + ' here with you'
-      : 'just you here';
-    if (tabs > 1) label += ', in ' + tabs + ' tabs';
-    if (elsewhere) label += ', ' + elsewhere + ' elsewhere on the site';
+    var label = UK
+      ? (n ? 'ще ' + n + ' тут із вами' : 'тут лише ви')
+      : (n ? n + ' other' + (n > 1 ? 's' : '') + ' here with you' : 'just you here');
+    if (tabs > 1) label += UK ? ', у ' + tabs + ' вкладках' : ', in ' + tabs + ' tabs';
+    if (elsewhere) label += UK ? ', ще ' + elsewhere + ' деінде на сайті' : ', ' + elsewhere + ' elsewhere on the site';
     /* The tab hint is its own quiet line, never a stranded word */
-    var hint = (!n && !elsewhere && tabs === 1) ? 'a second tab makes two' : '';
+    var hint = (!n && !elsewhere && tabs === 1) ? (UK ? 'з другою вкладкою вас буде двоє' : 'a second tab makes two') : '';
     document.querySelectorAll('[data-presence-count]').forEach(function (el) {
       el.textContent = label;
       /* the hint is its own line beside the status, not inside it:
