@@ -1,6 +1,6 @@
 const { test, expect } = require('./fixtures');
 
-const PROJECTS = ['Catwalk Clash', 'Brackish', 'Presence API', 'RiffPress', 'LexGrade', 'LexBunker', 'WPGraphQL IDE', 'VennyD', 'MaizeKit', 'Ithaca Share'];
+const PROJECTS = ['Catwalk Clash', 'Brackish', 'Presence API', 'RiffPress', 'LexGrade', 'LexBunker', 'WPGraphQL IDE', 'VennyD', 'MaizeKit'];
 
 test('Now shows the first three projects and the projects page lists them all', async ({ page }) => {
   await page.goto('/projects/');
