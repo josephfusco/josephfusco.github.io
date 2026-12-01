@@ -453,7 +453,7 @@ section.block > h2 {
   margin-top: 0.875rem;
 }
 /* A quotation is an exhibit: a clipped excerpt laid on the letter,
-   same stationery as the colophon slip, popped past the text edge */
+   the same stationery as the field note, popped past the text edge */
 .prose blockquote {
   margin: var(--lh) calc(var(--lh) * -1);
   padding: calc(var(--lh) * 0.5 - 1px) var(--lh);
@@ -714,7 +714,6 @@ section.block > h2 {
 .colophon-toggle:hover { color: var(--fg); border-color: var(--muted); }
 
 
-.colophon-toggle { anchor-name: --colophon-btn; }
 
 
 /* ---- Cutting edge, quietly: cross-page morphs ---- */
@@ -747,54 +746,6 @@ p, li, figcaption, dd, blockquote, .meta, .spec-note { text-wrap: pretty; }
 /* Masthead is static — pages begin at the beginning */
 .site-header-bg { display: none; }
 
-/* Colophon: native popover, anchored to its button, @starting-style entry */
-
-#colophon {
-  max-width: 21rem;
-  rotate: -1.1deg;
-  background: var(--card);
-  color: var(--fg);
-  border: 1px solid var(--border);
-  border-radius: 3px;
-  padding: 1rem 1.25rem;
-  box-shadow: 0 10px 24px -18px rgba(35, 28, 18, 0.5);
-  font-size: 0.8125rem;
-  line-height: 1.55;
-}
-#colophon h2 { margin: 0 0 0.5rem; font-size: 1rem; letter-spacing: 0; }
-#colophon p { margin: 0 0 0.75rem; color: var(--muted); }
-#colophon p:last-child { margin-bottom: 0; }
-
-@supports (anchor-name: --a) {
-  #colophon {
-    position: fixed;
-    position-anchor: --colophon-btn;
-    position-area: top span-left;
-    position-try-fallbacks: top span-right, bottom span-left, top, bottom;
-    margin: 0.5rem 0;
-  }
-}
-
-/* Popover entry/exit with @starting-style — no keyframes, no JS */
-#colophon {
-  opacity: 0;
-  transform: translateY(6px);
-  transition:
-    opacity 0.22s ease,
-    transform 0.22s ease,
-    overlay 0.22s ease allow-discrete,
-    display 0.22s ease allow-discrete;
-}
-#colophon:popover-open {
-  opacity: 1;
-  transform: none;
-}
-@starting-style {
-  #colophon:popover-open {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-}
 
 
 /* ---- Round two ---- */
@@ -850,8 +801,6 @@ p, li, figcaption, dd, blockquote, .meta, .spec-note { text-wrap: pretty; }
   .read-progress { display: none; }
   .cheese { display: none; }
   .peer-cursor { transition: none; }
-
-  #colophon { transition: none; transform: none; opacity: 1; }
 }
 
 /* Skip link: first tab stop, visible only when focused */
@@ -892,7 +841,7 @@ p, li, figcaption, dd, blockquote, .meta, .spec-note { text-wrap: pretty; }
 
 
 /* Links underline; visited links remember (the old web kept score) */
-.prose a, .lede a, .work p a, #colophon p a {
+.prose a, .lede a, .work p a {
   text-decoration: underline;
   text-underline-offset: 2px;
   text-decoration-thickness: 1px;
@@ -1496,7 +1445,7 @@ body.wire .powerline { display: none; }
   max-height: calc(100dvh - var(--space-l));
   margin: 0;
 }
-/* It arrives the way the colophon does, from the margin it lives in */
+/* It arrives from the margin it lives in */
 #field-guide {
   opacity: 0;
   translate: -6px -50%;
@@ -1568,7 +1517,7 @@ body.wire .powerline { display: none; }
     font-size: 0.8125rem;
     color: var(--fg);
   }
-  /* it arrives the way the colophon and the guide do */
+  /* it arrives the way the guide does */
   .region-select::picker(select) {
     opacity: 0;
     transition:
@@ -1692,8 +1641,6 @@ section.block > h2 {
   :root { interpolate-size: allow-keywords; }
 }
 
-/* Popover links are prose; the footer's toolbar margins stop at its edge */
-#colophon a { margin-right: 0; }
 
 /* The letter signs at the bottom right of the footer */
 .letter-close address { font-style: normal; }
@@ -1893,7 +1840,7 @@ body {
 .fineprint .camera .camera-lens { width: 7px; height: 7px; }
 
 /* The field note: live presence pinned to the page's quiet corner,
-   a slip of the same stationery as the colophon */
+   a slip of the letter's own stationery */
 /* Marginalia, not furniture: a pencilled note under the wire.
    The controls stay out of sight until you come near. */
 .field-note {
