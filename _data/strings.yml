@@ -27,8 +27,6 @@ en:
   field_guide: field guide
   legend_label: The field guide, one entry per species
   design: design
-  colophon: colophon
-  colophon_title: Colophon
   crafted: Crafted in Rochester, New York.
   photo: Take a photo
   cheese_title: Say cheese
@@ -74,8 +72,6 @@ uk:
   field_guide: визначник
   legend_label: Визначник птахів, один запис на вид
   design: дизайн
-  colophon: колофон
-  colophon_title: Колофон
   crafted: Зроблено в Рочестері, штат Нью-Йорк.
   photo: Зробити фото
   cheese_title: Скажіть «сир»
