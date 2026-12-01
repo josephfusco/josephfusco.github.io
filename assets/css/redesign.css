@@ -179,8 +179,8 @@ section.block > h2 {
   border: 1px solid var(--border);
   border-radius: 3px;
 }
-.work h3 a { color: var(--fg); }
-.work h3 a:hover { color: var(--accent); text-decoration: none; }
+:is(.work, .components) h3 a { color: var(--fg); }
+:is(.work, .components) h3 a:hover { color: var(--accent); text-decoration: none; }
 .work p { margin: 0; color: var(--muted); font-size: 0.9688rem; line-height: var(--lh); }
 /* The WordPress record, read from the .org activity feed at build
    time and set in the archive's own voice */
