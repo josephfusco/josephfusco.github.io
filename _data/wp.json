@@ -1,6 +1,72 @@
 {
   "activity": [
     {
+      "date": "2026-12-02",
+      "subject": "test: keep the post-locks film from running two wp-env processes at once",
+      "url": "https://github.com/WordPress/presence-api/pull/987",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "",
+      "url": "https://github.com/WordPress/presence-api/issues/986",
+      "what": "Created issue #986 in the WordPress/presence-api repository: Update WP-CLI to 3.0"
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "feat: let an agent read who is in a room through two…",
+      "url": "https://github.com/WordPress/presence-api/pull/985",
+      "what": "Opened a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "build(deps-dev): bump html-validate from 11.21.1 to 11.22.1",
+      "url": "https://github.com/WordPress/presence-api/pull/983",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "build(deps-dev): update phpstan/phpstan requirement from 2.3.6 to 2.3.7",
+      "url": "https://github.com/WordPress/presence-api/pull/977",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "build(deps-dev): bump @wordpress/env from 12.1.0 to 12.2.0",
+      "url": "https://github.com/WordPress/presence-api/pull/984",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "build(deps-dev): bump vitest from 5.1.1 to 5.1.2",
+      "url": "https://github.com/WordPress/presence-api/pull/981",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "build(deps-dev): bump @wordpress/e2e-test-utils-playwright from 3.2.0 to 3.3.0",
+      "url": "https://github.com/WordPress/presence-api/pull/979",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "build(deps): bump amannn/action-semantic-pull-request from 6.1.2 to 6.1.4",
+      "url": "https://github.com/WordPress/presence-api/pull/980",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "build(deps): bump the codeql-action group with 3 updates",
+      "url": "https://github.com/WordPress/presence-api/pull/978",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-02",
+      "subject": "build(deps-dev): bump @wordpress/eslint-plugin from 28.1.0 to 28.2.0",
+      "url": "https://github.com/WordPress/presence-api/pull/982",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
       "date": "2026-12-01",
       "subject": "",
       "url": "https://github.com/WordPress/presence-api/issues/976",
@@ -1267,5 +1333,5 @@
       "what": "Closed issue #749 on the WordPress/presence-api repository: Nothing in the plugin uses its own React hook"
     }
   ],
-  "fetched": "2026-12-02"
+  "fetched": "2026-12-03"
 }
