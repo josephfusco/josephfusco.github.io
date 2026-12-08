@@ -1,6 +1,120 @@
 {
   "activity": [
     {
+      "date": "2026-12-08",
+      "subject": "test: scan the conflict card and dialog with axe-core",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/195",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "test: scan the plugin's markup with axe-core",
+      "url": "https://github.com/WordPress/presence-api/pull/992",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "chore(trunk): release 0.1.1",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/193",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "fix: let release-please count from the 0.1.0 release",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/194",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "chore: point the RTC demo and docs at the Real-Time Collaboration plugin",
+      "url": "https://github.com/WordPress/presence-api/pull/990",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "docs: add an accessibility page",
+      "url": "https://github.com/WordPress/presence-api/pull/991",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "docs: add an accessibility page",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/192",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "ci: deploy each release to WordPress.org",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/191",
+      "what": "Opened a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "chore(trunk): release 0.1.0",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/177",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "",
+      "url": "https://github.com/WordPress/real-time-collaboration/issues/75",
+      "what": "Closed issue #75 on the WordPress/real-time-collaboration repository: Run intent-log with the PHP WebSocket daemon on a production WPVIP site"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "",
+      "url": "https://github.com/WordPress/real-time-collaboration/issues/148",
+      "what": "Closed issue #148 on the WordPress/real-time-collaboration repository: The editor cannot tell your other device from your other tab"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "",
+      "url": "https://github.com/WordPress/real-time-collaboration/issues/96",
+      "what": "Closed issue #96 on the WordPress/real-time-collaboration repository: Sync Engine: Merge UI & Exploration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "fix: leave the changelog alone when stamping the release version",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/190",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "docs: add an MCP example for collaborative post editing",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/182",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "feat: open Playground in a post where two people are already editing",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/189",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "fix: keep the version sync going when no n.e.x.t placeholder is left",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/188",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "fix: clear the Plugin Check errors in the plugin's own code",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/187",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "ci: list every commit type in the changelog",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/186",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-08",
+      "subject": "ci: drop the Presence API note from the Playground comment",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/185",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
       "date": "2026-12-07",
       "subject": "intent-log: let redo bring back an edit that undo canceled before it…",
       "url": "https://github.com/WordPress/gutenberg-sync-engines/pull/170",
