@@ -1,6 +1,42 @@
 {
   "activity": [
     {
+      "date": "2026-12-07",
+      "subject": "intent-log: let redo bring back an edit that undo canceled before it…",
+      "url": "https://github.com/WordPress/gutenberg-sync-engines/pull/170",
+      "what": "Merged a pull request in WordPress/gutenberg-sync-engines"
+    },
+    {
+      "date": "2026-12-07",
+      "subject": "Keep what a person types right after opening a post, under every…",
+      "url": "https://github.com/WordPress/gutenberg-sync-engines/pull/158",
+      "what": "Merged a pull request in WordPress/gutenberg-sync-engines"
+    },
+    {
+      "date": "2026-12-07",
+      "subject": "",
+      "url": "https://github.com/WordPress/gutenberg-sync-engines/issues/100",
+      "what": "Closed issue #100 on the WordPress/gutenberg-sync-engines repository: Text typed right after opening a post is silently lost (intent-log)"
+    },
+    {
+      "date": "2026-12-07",
+      "subject": "",
+      "url": "https://github.com/WordPress/gutenberg-sync-engines/issues/147",
+      "what": "Closed issue #147 on the WordPress/gutenberg-sync-engines repository: The editor cannot tell a second person from your own second tab"
+    },
+    {
+      "date": "2026-12-07",
+      "subject": "Tell a second person apart from your own second tab",
+      "url": "https://github.com/WordPress/gutenberg-sync-engines/pull/154",
+      "what": "Merged a pull request in WordPress/gutenberg-sync-engines"
+    },
+    {
+      "date": "2026-12-07",
+      "subject": "SSE: a presence refresh no longer wakes every other stream on the…",
+      "url": "https://github.com/WordPress/gutenberg-sync-engines/pull/150",
+      "what": "Merged a pull request in WordPress/gutenberg-sync-engines"
+    },
+    {
       "date": "2026-12-04",
       "subject": "",
       "url": "https://github.com/WordPress/presence-api/issues/986",
@@ -1313,43 +1349,7 @@
       "subject": "feat: raise a deprecation notice for positional presence arguments",
       "url": "https://github.com/WordPress/presence-api/pull/800",
       "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-08",
-      "subject": "Update to version 0.17.0 from GitHub",
-      "url": "https://plugins.trac.wordpress.org/changeset/3735395/",
-      "what": "Committed to Plugins SVN"
-    },
-    {
-      "date": "2026-10-08",
-      "subject": "chore(main): release 0.17.0",
-      "url": "https://github.com/WordPress/presence-api/pull/790",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-08",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/746",
-      "what": "Closed issue #746 on the WordPress/presence-api repository: 📌 Tracking: Build the plugin's own screens on its public API"
-    },
-    {
-      "date": "2026-10-08",
-      "subject": "test: build the expected feature lists from wp_presence_get_features()",
-      "url": "https://github.com/WordPress/presence-api/pull/798",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-08",
-      "subject": "feat: take an $args array in the presence functions",
-      "url": "https://github.com/WordPress/presence-api/pull/789",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-08",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/749",
-      "what": "Closed issue #749 on the WordPress/presence-api repository: Nothing in the plugin uses its own React hook"
     }
   ],
-  "fetched": "2026-12-06"
+  "fetched": "2026-12-08"
 }
