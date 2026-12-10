@@ -1,6 +1,78 @@
 {
   "activity": [
     {
+      "date": "2026-12-09",
+      "subject": "fix: fill the Playground demo with a Presence Scene",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/198",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "build(deps-dev): bump @playwright/test from 1.65.0 to 1.65.2",
+      "url": "https://github.com/WordPress/presence-api/pull/999",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "build(deps-dev): bump @wordpress/theme from 4.0.0 to 5.1.0",
+      "url": "https://github.com/WordPress/presence-api/pull/997",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "build(deps): bump actions/setup-node from 7.1.0 to 7.2.0",
+      "url": "https://github.com/WordPress/presence-api/pull/998",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "build(deps-dev): bump globals from 17.14.0 to 17.15.0",
+      "url": "https://github.com/WordPress/presence-api/pull/1001",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "build(deps-dev): bump @wordpress/scripts from 37.1.0 to 37.2.0",
+      "url": "https://github.com/WordPress/presence-api/pull/1000",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "build(deps): bump crate-ci/typos from 1.52.2 to 1.53.0",
+      "url": "https://github.com/WordPress/presence-api/pull/996",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "build(deps): bump astral-sh/setup-uv from 10.4.0 to 10.4.2",
+      "url": "https://github.com/WordPress/presence-api/pull/995",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "docs: say pull requests run axe-core",
+      "url": "https://github.com/WordPress/presence-api/pull/993",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "build(deps-dev): bump vite from 8.3.8 to 8.4.1",
+      "url": "https://github.com/WordPress/presence-api/pull/1002",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "feat: let a plugin keep its own presence on each scene actor's…",
+      "url": "https://github.com/WordPress/presence-api/pull/994",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-09",
+      "subject": "docs: say pull requests run axe-core",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/197",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
       "date": "2026-12-08",
       "subject": "test: scan the conflict card and dialog with axe-core",
       "url": "https://github.com/WordPress/real-time-collaboration/pull/195",
@@ -1355,115 +1427,7 @@
       "subject": "feat: register each switchable piece with the callback that adds its hooks",
       "url": "https://github.com/WordPress/presence-api/pull/814",
       "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "fix: cap the heartbeat ping's title and screen before storing them",
-      "url": "https://github.com/WordPress/presence-api/pull/816",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "test: cover the stale-screen notice's baseline, dismissal and message paths",
-      "url": "https://github.com/WordPress/presence-api/pull/812",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "build: lint the CSS with stylelint",
-      "url": "https://github.com/WordPress/presence-api/pull/811",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/806",
-      "what": "Closed issue #806 on the WordPress/presence-api repository: test_get_presence_reads_the_table_once_per_request fails when the clock ticks between its two reads"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "test: repeat the cached-read check when the clock ticks between its two…",
-      "url": "https://github.com/WordPress/presence-api/pull/810",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "docs: say the presence TTL is 150 seconds, not 60, in the…",
-      "url": "https://github.com/WordPress/presence-api/pull/804",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/676",
-      "what": "Closed issue #676 on the WordPress/presence-api repository: Make the presence write functions extensible before core freezes their signatures"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "test: cover the REST controller's validation, empty-room and failed-write paths",
-      "url": "https://github.com/WordPress/presence-api/pull/796",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "test: cover the front-end ping and the network Users list's pass-through paths",
-      "url": "https://github.com/WordPress/presence-api/pull/797",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "test: cover the presence helpers the admin surfaces share",
-      "url": "https://github.com/WordPress/presence-api/pull/795",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "test: cover the post-lock bridge's pass-through and early-return paths",
-      "url": "https://github.com/WordPress/presence-api/pull/794",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "test: add unit test coverage for privacy policy content, exporter and eraser",
-      "url": "https://github.com/WordPress/presence-api/pull/793",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/737",
-      "what": "Closed issue #737 on the WordPress/presence-api repository: Let a reader tell a room changed without reading every row"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "feat: let a reader check room versions without reading every row",
-      "url": "https://github.com/WordPress/presence-api/pull/791",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/735",
-      "what": "Closed issue #735 on the WordPress/presence-api repository: Take an $args array in the presence write functions instead of more…"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "feat: return WP_Error with specific refusal codes when presence write fails",
-      "url": "https://github.com/WordPress/presence-api/pull/792",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/736",
-      "what": "Closed issue #736 on the WordPress/presence-api repository: Say why a presence write was refused"
-    },
-    {
-      "date": "2026-10-09",
-      "subject": "feat: raise a deprecation notice for positional presence arguments",
-      "url": "https://github.com/WordPress/presence-api/pull/800",
-      "what": "Merged a pull request in WordPress/presence-api"
     }
   ],
-  "fetched": "2026-12-08"
+  "fetched": "2026-12-10"
 }
