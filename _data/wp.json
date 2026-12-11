@@ -1,6 +1,36 @@
 {
   "activity": [
     {
+      "date": "2026-12-10",
+      "subject": "Merge trunk into try/sync-engines-intent",
+      "url": "https://github.com/WordPress/gutenberg/pull/88466",
+      "what": "Opened a pull request in WordPress/gutenberg"
+    },
+    {
+      "date": "2026-12-10",
+      "subject": "fix: move the caret with the person's own undo and redo",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/201",
+      "what": "Opened a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-10",
+      "subject": "chore(trunk): release 0.2.0",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/196",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-10",
+      "subject": "feat!: make the intent-log protocol easier to read",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/200",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-10",
+      "subject": "test: focus the films' admin pane without clicking a layout-dependent element",
+      "url": "https://github.com/WordPress/presence-api/pull/1003",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
       "date": "2026-12-09",
       "subject": "fix: fill the Playground demo with a Presence Scene",
       "url": "https://github.com/WordPress/real-time-collaboration/pull/198",
@@ -1429,5 +1459,5 @@
       "what": "Merged a pull request in WordPress/presence-api"
     }
   ],
-  "fetched": "2026-12-10"
+  "fetched": "2026-12-11"
 }
