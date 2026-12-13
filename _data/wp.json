@@ -1,10 +1,40 @@
 {
   "activity": [
     {
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "subject": "",
       "url": "https://github.com/WordPress/real-time-collaboration/issues/204",
-      "what": "Created issue #204 in the WordPress/real-time-collaboration repository: Undo of a forward Delete leaves the caret after the restored text"
+      "what": "Closed issue #204 on the WordPress/real-time-collaboration repository: Undo of a forward Delete leaves the caret after the restored text"
+    },
+    {
+      "date": "2026-12-12",
+      "subject": "fix: put the caret in front of the text an undone forward…",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/205",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-12",
+      "subject": "ci: list props as Co-authored-by lines with WordPress.org emails",
+      "url": "https://github.com/WordPress/presence-api/pull/1005",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-12",
+      "subject": "",
+      "url": "https://github.com/WordPress/real-time-collaboration/issues/165",
+      "what": "Closed issue #165 on the WordPress/real-time-collaboration repository: Redo does nothing with intent-log"
+    },
+    {
+      "date": "2026-12-12",
+      "subject": "",
+      "url": "https://github.com/WordPress/real-time-collaboration/issues/199",
+      "what": "Closed issue #199 on the WordPress/real-time-collaboration repository: Caret is lost or misplaced after intent-log undo/redo"
+    },
+    {
+      "date": "2026-12-12",
+      "subject": "fix: move the caret with the person's own undo and redo",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/201",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
     },
     {
       "date": "2026-12-11",
@@ -17,12 +47,6 @@
       "subject": "Merge trunk into try/sync-engines-intent",
       "url": "https://github.com/WordPress/gutenberg/pull/88466",
       "what": "Opened a pull request in WordPress/gutenberg"
-    },
-    {
-      "date": "2026-12-10",
-      "subject": "fix: move the caret with the person's own undo and redo",
-      "url": "https://github.com/WordPress/real-time-collaboration/pull/201",
-      "what": "Opened a pull request in WordPress/real-time-collaboration"
     },
     {
       "date": "2026-12-10",
@@ -1337,37 +1361,7 @@
       "subject": "build: let check-private-calls.php run on Windows",
       "url": "https://github.com/WordPress/presence-api/pull/829",
       "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-13",
-      "subject": "Update to version 0.18.1 from GitHub",
-      "url": "https://plugins.trac.wordpress.org/changeset/3744962/",
-      "what": "Committed to Plugins SVN"
-    },
-    {
-      "date": "2026-10-13",
-      "subject": "chore(main): release 0.18.1",
-      "url": "https://github.com/WordPress/presence-api/pull/826",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-13",
-      "subject": "fix: show the admin bar presence node on phones and spell out…",
-      "url": "https://github.com/WordPress/presence-api/pull/830",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-13",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/821",
-      "what": "Closed issue #821 on the WordPress/presence-api repository: The admin bar faces are hidden on phones, and some names only…"
-    },
-    {
-      "date": "2026-10-13",
-      "subject": "test: cover the admin bar, active-posts widget and Users list edge paths",
-      "url": "https://github.com/WordPress/presence-api/pull/813",
-      "what": "Merged a pull request in WordPress/presence-api"
     }
   ],
-  "fetched": "2026-12-12"
+  "fetched": "2026-12-13"
 }
