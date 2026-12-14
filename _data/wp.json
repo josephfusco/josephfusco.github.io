@@ -1,6 +1,12 @@
 {
   "activity": [
     {
+      "date": "2026-12-13",
+      "subject": "chore: open the Playground scene demo in the post the scene writes…",
+      "url": "https://github.com/WordPress/presence-api/pull/1006",
+      "what": "Opened a pull request in WordPress/presence-api"
+    },
+    {
       "date": "2026-12-12",
       "subject": "",
       "url": "https://github.com/WordPress/real-time-collaboration/issues/204",
@@ -1301,67 +1307,7 @@
       "subject": "build(deps-dev): update phpstan/phpstan requirement from 2.2.16 to 2.3.0",
       "url": "https://github.com/WordPress/presence-api/pull/846",
       "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-14",
-      "subject": "docs: add a showcase page on GitHub Pages",
-      "url": "https://github.com/WordPress/presence-api/pull/840",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-14",
-      "subject": "refactor: drop the CLI command's class_exists() guard",
-      "url": "https://github.com/WordPress/presence-api/pull/837",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-14",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/808",
-      "what": "Closed issue #808 on the WordPress/presence-api repository: End-to-end tests run in Chromium only"
-    },
-    {
-      "date": "2026-10-14",
-      "subject": "test: run the cross-tab, visibility and admin bar contrast specs in Firefox…",
-      "url": "https://github.com/WordPress/presence-api/pull/838",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-14",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/836",
-      "what": "Created issue #836 in the WordPress/presence-api repository: The post query cache hasn't been measured before and after post locks…"
-    },
-    {
-      "date": "2026-10-14",
-      "subject": "",
-      "url": "https://github.com/WordPress/gutenberg/issues/84712",
-      "what": "Created issue #84712 in the WordPress/gutenberg repository: Audio: measure waveform peaks once at upload and store them with the…"
-    },
-    {
-      "date": "2026-10-14",
-      "subject": "ci: open the release pull request as github-actions[bot]",
-      "url": "https://github.com/WordPress/presence-api/pull/832",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-14",
-      "subject": "test: cover the heartbeat-events utility functions",
-      "url": "https://github.com/WordPress/presence-api/pull/827",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-14",
-      "subject": "test: cover the synced pattern editors notice",
-      "url": "https://github.com/WordPress/presence-api/pull/828",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-14",
-      "subject": "build: let check-private-calls.php run on Windows",
-      "url": "https://github.com/WordPress/presence-api/pull/829",
-      "what": "Merged a pull request in WordPress/presence-api"
     }
   ],
-  "fetched": "2026-12-13"
+  "fetched": "2026-12-14"
 }
