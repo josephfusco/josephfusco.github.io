@@ -1,6 +1,12 @@
 {
   "activity": [
     {
+      "date": "2026-12-16",
+      "subject": "",
+      "url": "https://github.com/WordPress/real-time-collaboration/issues/212",
+      "what": "Created issue #212 in the WordPress/real-time-collaboration repository: 📌 Tracking: Real-Time Collaboration path to Core"
+    },
+    {
       "date": "2026-12-15",
       "subject": "Sync: Let a plugin enable collaboration and register its own entity sync…",
       "url": "https://github.com/WordPress/gutenberg/pull/88655",
