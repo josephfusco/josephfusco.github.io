@@ -1,16 +1,58 @@
 {
   "activity": [
     {
+      "date": "2026-12-15",
+      "subject": "Sync: Let a plugin enable collaboration and register its own entity sync…",
+      "url": "https://github.com/WordPress/gutenberg/pull/88655",
+      "what": "Opened a pull request in WordPress/gutenberg"
+    },
+    {
+      "date": "2026-12-15",
+      "subject": "refactor: render conflict diffs with the editor's diff hook and resources component",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/211",
+      "what": "Opened a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-15",
+      "subject": "",
+      "url": "https://github.com/WordPress/real-time-collaboration/issues/206",
+      "what": "Closed issue #206 on the WordPress/real-time-collaboration repository: Undo of several forward Deletes at one spot brings the text back…"
+    },
+    {
+      "date": "2026-12-15",
+      "subject": "chore(trunk): release 0.2.1",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/203",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-15",
+      "subject": "refactor: move the plugin into plugins/real-time-collaboration",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/210",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-15",
+      "subject": "",
+      "url": "https://github.com/WordPress/real-time-collaboration/issues/207",
+      "what": "Closed issue #207 on the WordPress/real-time-collaboration repository: A second undo after undoing a burst of forward Deletes removes unrelated…"
+    },
+    {
+      "date": "2026-12-15",
+      "subject": "fix: undo the whole typed run on a second undo after a…",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/209",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-15",
+      "subject": "fix: undo a coalesced text burst as one edit so it restores…",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/208",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
       "date": "2026-12-14",
       "subject": "Editor: Expose the revisions block differ through the private APIs",
       "url": "https://github.com/WordPress/gutenberg/pull/88584",
       "what": "Opened a pull request in WordPress/gutenberg"
-    },
-    {
-      "date": "2026-12-14",
-      "subject": "refactor: move the plugin into plugins/real-time-collaboration",
-      "url": "https://github.com/WordPress/real-time-collaboration/pull/210",
-      "what": "Opened a pull request in WordPress/real-time-collaboration"
     },
     {
       "date": "2026-12-14",
@@ -1205,55 +1247,7 @@
       "subject": "test: check the plugin's screens with JavaScript turned off",
       "url": "https://github.com/WordPress/presence-api/pull/857",
       "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-16",
-      "subject": "Update to version 0.18.2 from GitHub",
-      "url": "https://plugins.trac.wordpress.org/changeset/3751178/",
-      "what": "Committed to Plugins SVN"
-    },
-    {
-      "date": "2026-10-16",
-      "subject": "chore(main): release 0.18.2",
-      "url": "https://github.com/WordPress/presence-api/pull/831",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-16",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/824",
-      "what": "Closed issue #824 on the WordPress/presence-api repository: The plugin's markup hasn't been validated"
-    },
-    {
-      "date": "2026-10-16",
-      "subject": "test: validate the plugin's markup in e2e",
-      "url": "https://github.com/WordPress/presence-api/pull/852",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-16",
-      "subject": "docs: ask reviewers what the diff already answers",
-      "url": "https://github.com/WordPress/presence-api/pull/854",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-16",
-      "subject": "ci: give each pinned action's comment its exact version",
-      "url": "https://github.com/WordPress/presence-api/pull/853",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-16",
-      "subject": "test: add a drop-in that measures the post query cache with post…",
-      "url": "https://github.com/WordPress/presence-api/pull/851",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-16",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/839",
-      "what": "Closed issue #839 on the WordPress/presence-api repository: A showcase page on GitHub Pages, to stage future announcement"
     }
   ],
-  "fetched": "2026-12-15"
+  "fetched": "2026-12-16"
 }
