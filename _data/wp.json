@@ -1,6 +1,54 @@
 {
   "activity": [
     {
+      "date": "2026-12-17",
+      "subject": "ci: cache the films' ffmpeg packages with the Playwright ones",
+      "url": "https://github.com/WordPress/presence-api/pull/1021",
+      "what": "Opened a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-17",
+      "subject": "build(deps): bump googleapis/release-please-action from 5.0.0 to 5.0.1",
+      "url": "https://github.com/WordPress/presence-api/pull/1015",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-17",
+      "subject": "build(deps): bump the codeql-action group with 3 updates",
+      "url": "https://github.com/WordPress/presence-api/pull/1013",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-17",
+      "subject": "build(deps-dev): bump @wordpress/env from 12.2.0 to 12.3.0",
+      "url": "https://github.com/WordPress/presence-api/pull/1014",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-17",
+      "subject": "build(deps-dev): bump vite from 8.4.1 to 8.4.2",
+      "url": "https://github.com/WordPress/presence-api/pull/1016",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-17",
+      "subject": "build(deps-dev): bump html-validate from 11.22.1 to 11.27.0",
+      "url": "https://github.com/WordPress/presence-api/pull/1018",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-17",
+      "subject": "build(deps-dev): update phpstan/phpstan requirement from 2.3.7 to 2.4.0",
+      "url": "https://github.com/WordPress/presence-api/pull/1011",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-17",
+      "subject": "build(deps-dev): bump @wordpress/eslint-plugin from 28.2.0 to 29.0.0",
+      "url": "https://github.com/WordPress/presence-api/pull/1017",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
       "date": "2026-12-16",
       "subject": "",
       "url": "https://github.com/WordPress/real-time-collaboration/issues/212",
@@ -1255,5 +1303,5 @@
       "what": "Merged a pull request in WordPress/presence-api"
     }
   ],
-  "fetched": "2026-12-16"
+  "fetched": "2026-12-17"
 }
