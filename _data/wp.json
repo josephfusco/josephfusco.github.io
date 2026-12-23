@@ -1079,43 +1079,7 @@
       "subject": "fix: preserve post locks on logout from another session",
       "url": "https://github.com/WordPress/presence-api/pull/893",
       "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-23",
-      "subject": "fix: write wp presence set as WP-CLI's --user, and three smaller corrections",
-      "url": "https://github.com/WordPress/presence-api/pull/887",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-23",
-      "subject": "chore: remove dead code found in a pre-release sweep",
-      "url": "https://github.com/WordPress/presence-api/pull/889",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-23",
-      "subject": "docs: correct comments that drifted from the code",
-      "url": "https://github.com/WordPress/presence-api/pull/888",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-23",
-      "subject": "test: assert a REST settings save with no group bumps no screen…",
-      "url": "https://github.com/WordPress/presence-api/pull/870",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-23",
-      "subject": "ci: restore the Playwright package cache from any image or version",
-      "url": "https://github.com/WordPress/presence-api/pull/885",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-23",
-      "subject": "test: keep the admin bar's first-post-room test from depending on the clock",
-      "url": "https://github.com/WordPress/presence-api/pull/886",
-      "what": "Merged a pull request in WordPress/presence-api"
     }
   ],
-  "fetched": "2026-12-22"
+  "fetched": "2026-12-23"
 }
