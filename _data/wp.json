@@ -1,10 +1,124 @@
 {
   "activity": [
     {
-      "date": "2026-12-17",
+      "date": "2026-12-24",
+      "subject": "fix: send afterRowId from the Playground demo's actors so the editor sees…",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/222",
+      "what": "Opened a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "test: wait for the take-over page to load before hiding the editor…",
+      "url": "https://github.com/WordPress/presence-api/pull/1029",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "Update to version 0.22.0 from GitHub",
+      "url": "https://plugins.trac.wordpress.org/changeset/3888817/",
+      "what": "Committed to Plugins SVN"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "chore(main): release 0.22.0",
+      "url": "https://github.com/WordPress/presence-api/pull/989",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "",
+      "url": "https://github.com/WordPress/presence-api/issues/917",
+      "what": "Closed issue #917 on the WordPress/presence-api repository: Build a proof-of-concept integration for WooCommerce orders (HPOS)"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "feat: show who else has a WooCommerce order open and warn when…",
+      "url": "https://github.com/WordPress/presence-api/pull/1004",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
       "subject": "ci: cache the films' ffmpeg packages with the Playwright ones",
       "url": "https://github.com/WordPress/presence-api/pull/1021",
-      "what": "Opened a pull request in WordPress/presence-api"
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "chore(trunk): release 0.3.0",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/215",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "",
+      "url": "https://github.com/WordPress/presence-api/issues/1007",
+      "what": "Closed issue #1007 on the WordPress/presence-api repository: A plugin can't say who may read or mark its own screen…"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "feat: let a plugin decide who may read or mark its own…",
+      "url": "https://github.com/WordPress/presence-api/pull/1019",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "build(deps-dev): bump vite from 8.4.2 to 8.4.4",
+      "url": "https://github.com/WordPress/presence-api/pull/1022",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "build(deps): bump googleapis/release-please-action from 5.0.1 to 5.0.3",
+      "url": "https://github.com/WordPress/presence-api/pull/1026",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "build(deps-dev): bump html-validate from 11.27.0 to 11.29.0",
+      "url": "https://github.com/WordPress/presence-api/pull/1023",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "build(deps-dev): bump @playwright/test from 1.65.2 to 1.66.0",
+      "url": "https://github.com/WordPress/presence-api/pull/1025",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "build(deps-dev): bump mermaid from 12.3.0 to 12.4.1",
+      "url": "https://github.com/WordPress/presence-api/pull/1012",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "build(deps-dev): bump @wordpress/env from 12.3.0 to 12.4.1",
+      "url": "https://github.com/WordPress/presence-api/pull/1028",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "build(deps): bump the codeql-action group with 3 updates",
+      "url": "https://github.com/WordPress/presence-api/pull/1024",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "build(deps): bump actions/upload-pages-artifact from 5.0.0 to 5.0.1",
+      "url": "https://github.com/WordPress/presence-api/pull/1027",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "fix: reset presence hook state when room changes",
+      "url": "https://github.com/WordPress/presence-api/pull/1020",
+      "what": "Merged a pull request in WordPress/presence-api"
+    },
+    {
+      "date": "2026-12-23",
+      "subject": "refactor: render conflict diffs with the editor's diff hook and resources component",
+      "url": "https://github.com/WordPress/real-time-collaboration/pull/211",
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
     },
     {
       "date": "2026-12-17",
@@ -59,12 +173,6 @@
       "subject": "Sync: Let a plugin enable collaboration and register its own entity sync…",
       "url": "https://github.com/WordPress/gutenberg/pull/88655",
       "what": "Opened a pull request in WordPress/gutenberg"
-    },
-    {
-      "date": "2026-12-15",
-      "subject": "refactor: render conflict diffs with the editor's diff hook and resources component",
-      "url": "https://github.com/WordPress/real-time-collaboration/pull/211",
-      "what": "Opened a pull request in WordPress/real-time-collaboration"
     },
     {
       "date": "2026-12-15",
@@ -1081,5 +1189,5 @@
       "what": "Merged a pull request in WordPress/presence-api"
     }
   ],
-  "fetched": "2026-12-23"
+  "fetched": "2026-12-24"
 }
