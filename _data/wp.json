@@ -1109,13 +1109,7 @@
       "subject": "",
       "url": "https://wordpress.slack.com/archives/C0FRG66LR/p1793278104.193089",
       "what": "Gave props in Slack: Props to @intenzi, @ashu4035, @iamchitti, @iqbal1hossain, @wp24horas, https://profiles.wordpress.org/aldorza/, @bejignesh, https://profiles.wordpress.org/moriikuri/, @obenland, https://profiles.wordpress.org/ishitaj34/, https://profiles.wordpress.org/zahidui/, @theaminuldev, @muneebashraf,…"
-    },
-    {
-      "date": "2026-10-27",
-      "subject": "ci: get pull requests their CI results sooner",
-      "url": "https://github.com/WordPress/presence-api/pull/902",
-      "what": "Merged a pull request in WordPress/presence-api"
     }
   ],
-  "fetched": "2026-12-26"
+  "fetched": "2026-12-27"
 }
