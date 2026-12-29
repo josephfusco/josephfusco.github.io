@@ -1,10 +1,16 @@
 {
   "activity": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-29",
       "subject": "fix: send afterRowId from the Playground demo's actors so the editor sees…",
       "url": "https://github.com/WordPress/real-time-collaboration/pull/222",
-      "what": "Opened a pull request in WordPress/real-time-collaboration"
+      "what": "Merged a pull request in WordPress/real-time-collaboration"
+    },
+    {
+      "date": "2026-12-29",
+      "subject": "",
+      "url": "https://github.com/WordPress/gutenberg/pull/88655",
+      "what": "Closed pull request #88655 on WordPress/gutenberg: Sync: Let a plugin enable collaboration and register its own entity sync…"
     },
     {
       "date": "2026-12-23",
@@ -167,12 +173,6 @@
       "subject": "",
       "url": "https://github.com/WordPress/real-time-collaboration/issues/212",
       "what": "Created issue #212 in the WordPress/real-time-collaboration repository: 📌 Tracking: Real-Time Collaboration path to Core"
-    },
-    {
-      "date": "2026-12-15",
-      "subject": "Sync: Let a plugin enable collaboration and register its own entity sync…",
-      "url": "https://github.com/WordPress/gutenberg/pull/88655",
-      "what": "Opened a pull request in WordPress/gutenberg"
     },
     {
       "date": "2026-12-15",
@@ -1025,91 +1025,7 @@
       "subject": "feat: let a plugin add its own scene steps and scenes, and…",
       "url": "https://github.com/WordPress/presence-api/pull/918",
       "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "Update to version 0.19.0 from GitHub",
-      "url": "https://plugins.trac.wordpress.org/changeset/3773757/",
-      "what": "Committed to Plugins SVN"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "chore(main): release 0.19.0",
-      "url": "https://github.com/WordPress/presence-api/pull/912",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "Media: Keep the tags of audio files without ID3, such as FLAC,…",
-      "url": "https://github.com/WordPress/wordpress-develop/pull/15185",
-      "what": "Opened a pull request in WordPress/wordpress-develop"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "",
-      "url": "https://core.trac.wordpress.org/ticket/66417",
-      "what": "Created ticket #66417 on Core Trac: wp_read_audio_metadata() keeps no tags from FLAC, Ogg or M4A files"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "docs: polish the showcase page",
-      "url": "https://github.com/WordPress/presence-api/pull/913",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "feat: add a presence-api.keepalive filter so a push transport can hold a…",
-      "url": "https://github.com/WordPress/presence-api/pull/904",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "build(deps-dev): bump @wordpress/eslint-plugin from 27.1.0 to 28.0.0",
-      "url": "https://github.com/WordPress/presence-api/pull/906",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "build(deps-dev): bump vite from 8.3.4 to 8.3.5",
-      "url": "https://github.com/WordPress/presence-api/pull/908",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "build(deps-dev): bump html-validate from 11.16.2 to 11.17.0",
-      "url": "https://github.com/WordPress/presence-api/pull/909",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "build(deps): bump the codeql-action group with 3 updates",
-      "url": "https://github.com/WordPress/presence-api/pull/910",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "build(deps-dev): bump @wordpress/scripts from 36.1.0 to 37.0.0",
-      "url": "https://github.com/WordPress/presence-api/pull/907",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "feat: add a presence-api.roomChanged action that refreshes presence now",
-      "url": "https://github.com/WordPress/presence-api/pull/903",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "build(deps): bump astral-sh/setup-uv from 10.3.0 to 10.3.1",
-      "url": "https://github.com/WordPress/presence-api/pull/911",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-29",
-      "subject": "",
-      "url": "https://wordpress.slack.com/archives/C0FRG66LR/p1793278104.193089",
-      "what": "Gave props in Slack: Props to @intenzi, @ashu4035, @iamchitti, @iqbal1hossain, @wp24horas, https://profiles.wordpress.org/aldorza/, @bejignesh, https://profiles.wordpress.org/moriikuri/, @obenland, https://profiles.wordpress.org/ishitaj34/, https://profiles.wordpress.org/zahidui/, @theaminuldev, @muneebashraf,…"
     }
   ],
-  "fetched": "2026-12-28"
+  "fetched": "2026-12-29"
 }
