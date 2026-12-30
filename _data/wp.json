@@ -2,6 +2,12 @@
   "activity": [
     {
       "date": "2026-12-29",
+      "subject": "",
+      "url": "https://github.com/WordPress/gutenberg/pull/88584",
+      "what": "Pull request #88584 merged into WordPress/gutenberg: Editor: Expose the revisions block differ through the private APIs"
+    },
+    {
+      "date": "2026-12-29",
       "subject": "fix: send afterRowId from the Playground demo's actors so the editor sees…",
       "url": "https://github.com/WordPress/real-time-collaboration/pull/222",
       "what": "Merged a pull request in WordPress/real-time-collaboration"
@@ -209,12 +215,6 @@
       "subject": "fix: undo a coalesced text burst as one edit so it restores…",
       "url": "https://github.com/WordPress/real-time-collaboration/pull/208",
       "what": "Merged a pull request in WordPress/real-time-collaboration"
-    },
-    {
-      "date": "2026-12-14",
-      "subject": "Editor: Expose the revisions block differ through the private APIs",
-      "url": "https://github.com/WordPress/gutenberg/pull/88584",
-      "what": "Opened a pull request in WordPress/gutenberg"
     },
     {
       "date": "2026-12-14",
@@ -1013,19 +1013,7 @@
       "subject": "feat: fire `wp_presence_room_changed` when an edited post's title or status changes",
       "url": "https://github.com/WordPress/presence-api/pull/915",
       "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-30",
-      "subject": "ci: attach a presence-scenes.zip to each Presence API release",
-      "url": "https://github.com/WordPress/presence-api/pull/919",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-30",
-      "subject": "feat: let a plugin add its own scene steps and scenes, and…",
-      "url": "https://github.com/WordPress/presence-api/pull/918",
-      "what": "Merged a pull request in WordPress/presence-api"
     }
   ],
-  "fetched": "2026-12-29"
+  "fetched": "2026-12-30"
 }
