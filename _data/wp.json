@@ -971,49 +971,7 @@
       "subject": "docs: publish the docs under /docs on GitHub Pages",
       "url": "https://github.com/WordPress/presence-api/pull/925",
       "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-31",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/901",
-      "what": "Closed issue #901 on the WordPress/presence-api repository: Let a push transport update presence without Heartbeat"
-    },
-    {
-      "date": "2026-10-31",
-      "subject": "feat: add wp_presence_admin_state() so a relay can write the rows Heartbeat writes",
-      "url": "https://github.com/WordPress/presence-api/pull/924",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-31",
-      "subject": "ci: file Presence Scenes pull requests under the Presence API release milestone",
-      "url": "https://github.com/WordPress/presence-api/pull/920",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-31",
-      "subject": "",
-      "url": "https://github.com/WordPress/presence-api/issues/916",
-      "what": "Closed issue #916 on the WordPress/presence-api repository: Document a pattern for custom rooms on non-post screens"
-    },
-    {
-      "date": "2026-10-31",
-      "subject": "docs: add a custom rooms pattern for screens that aren't posts",
-      "url": "https://github.com/WordPress/presence-api/pull/922",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-31",
-      "subject": "fix: keep the admin bar's presence menu current while it is open",
-      "url": "https://github.com/WordPress/presence-api/pull/914",
-      "what": "Merged a pull request in WordPress/presence-api"
-    },
-    {
-      "date": "2026-10-31",
-      "subject": "feat: fire `wp_presence_room_changed` when an edited post's title or status changes",
-      "url": "https://github.com/WordPress/presence-api/pull/915",
-      "what": "Merged a pull request in WordPress/presence-api"
     }
   ],
-  "fetched": "2026-12-30"
+  "fetched": "2026-12-31"
 }
