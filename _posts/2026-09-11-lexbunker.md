@@ -21,7 +21,7 @@ Nothing on screen is a guess. A document number comes from the name the court's 
 
 A scanned page has no text of its own. If Tesseract is installed where WordPress runs, it reads the scan during the import, and otherwise the file explorer reads it in the browser, so there is nothing else to install. A word read wrong can be corrected under the page.
 
-Mail comes from Apple Mail on a Mac, or from a mailbox exported from any mail program. Give an address or a whole domain, tick the messages, and only those are copied in, each attached PDF becoming a paper of its own. A message is then listed, searched and cited with the papers, as "Email from Jane Roe to John Public, March 10, 2031, re: Schedule".
+Mail comes from Apple Mail on a Mac, or from a mailbox exported from any mail program. Give an address or a whole domain, tick the messages, and those are copied in, each attached PDF becoming a paper of its own. Later mail from an address you keep is copied too, unless that is turned off. A message is then listed, searched and cited with the papers, as "Email from Jane Roe to John Public, March 10, 2031, re: Schedule".
 
 Ten tools are registered on the Abilities API, `lexbunker/search`, `lexbunker/document` and `lexbunker/cite` among them, and served over MCP to whatever agent is already running. An agent can ask where the case stands, search it, read any page word for word, list what was filed and heard between two days, list the court's orders, get a citation written the way the court writes it, and read the mail. The tools only read. A page comes back saying whose words it holds: the court's own text, OCR's reading of a scan, or a person's correction of that reading.
 
@@ -31,6 +31,6 @@ Connecting an agent makes an application password that opens those tools and not
 
 While an agent reads, the mark at the top of the screen lights and a line beside it says what was read. The list keeps what was asked and the page it led to, never the words of the answer, and it stays on the site.
 
-The tools are commands too. `wp lexbunker search`, `wp lexbunker timeline` and `wp lexbunker cite` give the tools' answers in a terminal, and `wp lexbunker import` reads a folder without the browser. For an exhibit, `wp lexbunker correspondence` writes out a case's messages, each as a PDF beside the message itself, with every attached file and a list of every file's SHA-256.
+Most of the tools are commands too. `wp lexbunker search`, `wp lexbunker timeline` and `wp lexbunker cite` give the tools' answers in a terminal, and `wp lexbunker import` reads a folder without the browser. For an exhibit, `wp lexbunker correspondence` writes out a case's messages, each as a PDF beside the message itself, with every attached file and a list of every file's SHA-256.
 
 The plugin has no account, analytics or crash reports, and it never calls a model. Its one request to the internet is a check with GitHub for a newer release, about every twelve hours and with no site address, and one line in `wp-config.php` turns it off. What an agent reads is another matter: a hosted agent sends it to the company that runs it.
