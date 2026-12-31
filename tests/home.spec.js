@@ -47,6 +47,20 @@ test('Lately reads as days, one line per repository', async ({ page }) => {
   }
 });
 
+test('Lately leaves out a release, whichever branch it was cut from', async ({ page }) => {
+  // the relay answers for one made-up repository: two releases and the work they shipped
+  const merged = (n, subject) => ({ date: '2026-12-30', subject, what: 'Merged a pull request in WordPress/example-plugin', url: `https://github.com/WordPress/example-plugin/pull/${n}` });
+  await page.route('https://josephfus.co/wp-activity', (route) => route.fulfill({ json: { items: [
+    merged(3, 'chore(trunk): release 0.4.0'),
+    merged(2, 'chore: release example-plugin 0.3.1'),
+    merged(1, 'fix: keep the caret where it was'),
+  ] } }));
+  await page.goto('/');
+  const list = page.locator('[data-lately]');
+  await expect(list).not.toHaveAttribute('aria-busy', /.*/);
+  await expect(list.locator('li:not(.lately-day)').first()).toHaveText('Keep the caret where it was');
+});
+
 test('Writing keeps the 1.75rem grid, years included', async ({ page }) => {
   await page.goto('/');
   const off = await page.evaluate(() => {

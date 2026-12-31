@@ -23,9 +23,12 @@
   }
 
   /* Releases and the SVN sync that follows each one say the same
-     thing as the work they ship; they are bookkeeping, not work. */
+     thing as the work they ship; they are bookkeeping, not work. A
+     release is titled for the branch it is cut from, main in one
+     repository and trunk in another, so any branch counts, and so
+     does a package named before the version. */
   var NOISE = [
-    /^chore\(main\): release\b/i,
+    /^chore(?:\([^)]*\))?!?:\s*release\s+(?:\S+\s+)?v?\d/i,
     /^update to version \S+ from github$/i
   ];
 
