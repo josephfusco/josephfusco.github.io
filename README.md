@@ -20,6 +20,8 @@ A source cited in a post is linked where it is mentioned, followed by its Waybac
 
 The site is also in Ukrainian, under `/uk/`. A page's translation is the same file in `uk/`, and a post's is the same filename in `_uk/`, each with `/uk` before its permalink. The words the layouts say are in `_data/strings.yml`; a project's Ukrainian sits beside its English in `_includes/projects.html`. A page links to its translation when one has been written.
 
+An app's help and privacy pages are under `/apps/`, in a folder named for the app: `index.html`, `privacy/index.html` and `style.css`, copied as they stand from the app's own project, which keeps them in its `Store/site`. The app's store listing names both addresses, so they stay where they are. If one ever must move, its first address stays as a `redirect_to` page and joins the list in `tests/relics.spec.js`.
+
 # Tests
 
 ```sh
@@ -27,7 +29,7 @@ npm ci && npx playwright install chromium
 npm test
 ```
 
-Playwright builds the site and checks what has broken before: the nav marking the wrong page, the margins leaving the title's baseline, paragraphs leaving the grid, Lately repeating itself, a clamped line showing through, the masthead stacking on a phone, a quotation leaning left, birds hanging under the far wire, and old addresses that no longer answer. CI runs them on every pull request.
+Playwright builds the site and checks what has broken before: the nav marking the wrong page, the margins leaving the title's baseline, paragraphs leaving the grid, Lately repeating itself, a clamped line showing through, the masthead stacking on a phone, a quotation leaning left, birds hanging under the far wire, old addresses that no longer answer, and an app's pages outside `/apps/` or without their pair. CI runs them on every pull request.
 
 # License
 
