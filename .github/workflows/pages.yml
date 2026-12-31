@@ -50,8 +50,28 @@ jobs:
           JEKYLL_ENV: production
       - uses: actions/upload-pages-artifact@v3
 
+  # publishing waits on two of the tests: every app's pages in their place under
+  # /apps/, and old addresses still answering. They ask the built site for its
+  # pages and open no browser, so none is installed
+  addresses:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.4"
+          bundler-cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx playwright test tests/apps.spec.js tests/relics.spec.js --project=desktop
+
   deploy:
-    needs: build
+    needs: [build, addresses]
     runs-on: ubuntu-latest
     environment:
       name: github-pages

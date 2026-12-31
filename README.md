@@ -29,7 +29,7 @@ npm ci && npx playwright install chromium
 npm test
 ```
 
-Playwright builds the site and checks what has broken before: the nav marking the wrong page, the margins leaving the title's baseline, paragraphs leaving the grid, Lately repeating itself, a clamped line showing through, the masthead stacking on a phone, a quotation leaning left, birds hanging under the far wire, old addresses that no longer answer, and an app's pages outside `/apps/` or without their pair. CI runs them on every pull request.
+Playwright builds the site and checks what has broken before: the nav marking the wrong page, the margins leaving the title's baseline, paragraphs leaving the grid, Lately repeating itself, a clamped line showing through, the masthead stacking on a phone, a quotation leaning left, birds hanging under the far wire, old addresses that no longer answer, and an app's pages outside `/apps/` or without their pair. CI runs them on every pull request, and publishing waits for two of them: an app's pages in their place, and old addresses still answering.
 
 # License
 
