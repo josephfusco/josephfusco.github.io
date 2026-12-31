@@ -3,35 +3,34 @@ layout: post
 title: LexBunker, a court case as a WordPress site
 permalink: lexbunker
 tags: [Law, WordPress]
+last_modified_at: 2026-12-30
 ---
 
-I built LexBunker for my own court case. It is a WordPress plugin. Each case is a site in a multisite network, and every paper in the case is a post.
+I built LexBunker for my own court case. It is a WordPress plugin, free and open source, for people handling their own case and for solo lawyers. It reads the PDFs downloaded from NYSCEF or PACER, in the folder they are already in, and makes every page searchable and citable, scanned pages included. The site is [lexbunker.org](https://lexbunker.org), and the source is on [GitHub](https://github.com/LexBunker/LexBunker).
 
-Documents, email, transcripts and receipts are four post types — `lexbunker_document`, `lexbunker_email`, `lexbunker_transcript`, `lexbunker_receipt` — carrying the case id, the document number, the filed date and the side that filed it in post meta. The canvas is a query across all four.
+Every paper in a case is a post of one type, `lexbunker_paper`, and each case is a term in one taxonomy, `lexbunker_case`. A paper carries the file's path, the document number, the filed date and who filed it in post meta, and the words of every page sit in a table of the plugin's own. The PDFs never leave the folder. Neither the post type nor the taxonomy is public or in WordPress's own REST routes, so the plugin's routes and tools are the only way in.
 
 <figure>
-  <img src="/assets/images/lexbunker-canvas.png" alt="A case on one timeline: pending motions, decided motions, court dates and other papers as rows across two years, with each side's counsel marked along the top." width="2880" height="830">
-  <ul class="figure-key" aria-label="How to read the canvas">
-    <li><span class="key key-diamond" aria-hidden="true"></span>court date</li>
-    <li><span class="key key-square" aria-hidden="true"></span>the order that decided it</li>
-    <li><span class="key key-dot key-p" aria-hidden="true"></span>filed by the plaintiff</li>
-    <li><span class="key key-dot key-d" aria-hidden="true"></span>filed by the defendant</li>
-    <li><span class="key key-line" aria-hidden="true"></span>a motion, from filing onward</li>
-  </ul>
+  <img src="/assets/images/lexbunker-explorer.webp" alt="A made-up case in LexBunker: its fifteen papers listed by the court's document number and filed date, with the decision and order on motion open beside the list." width="2400" height="1670">
   <figcaption>A generated demo case. No real matter appears here.</figcaption>
 </figure>
 
-The interface is WP-CLI. `wp lexbunker import` walks a folder of PDFs and takes the text layer where there is one; `wp lexbunker ocr-backfill` does the rest. Mail arrives as mbox or `.eml`, the OurFamilyWizard report arrives as the PDF the parent downloads, and `wp lexbunker set-address` decides whom an address writes for.
+The front page is a file explorer, and nobody sees it without signing in. It lists a case's papers in the court's order, each with its document number and the filed date from the stamp, and opens the PDF beside the list. One search box looks through every page and opens the paper at the page it found. Words in double quotes are found as that exact phrase, across line breaks and hyphenated line ends.
 
-Twenty tools are registered on the Abilities API — `lexbunker/list-documents`, `lexbunker/canvas`, `lexbunker/document` among them — and served over MCP to whatever assistant is already running. Every reply is bounded by a size cap per tool. A quote comes back only when it matches the source exactly; paraphrase returns nothing, which is the whole of the hallucination story.
+Nothing on screen is a guess. A document number comes from the name the court's system gave the file, from the stamp on the page, or from a name that is the number and nothing else, and a filed date comes from the stamp only. A file with none of these is still listed, by its name.
 
-`wp lexbunker lint-motions` reads the motion list against the transcripts and prints what disagrees: a motion still showing pending with no order on file, where a transcript has the court granting it from the bench, cited to the page and the line. It changes nothing.
+A scanned page has no text of its own. If Tesseract is installed where WordPress runs, it reads the scan during the import, and otherwise the file explorer reads it in the browser, so there is nothing else to install. A word read wrong can be corrected under the page.
 
-The rest of it is commands.
+Mail comes from Apple Mail on a Mac, or from a mailbox exported from any mail program. Give an address or a whole domain, tick the messages, and those are copied in, each attached PDF becoming a paper of its own. Later mail from an address you keep is copied too, unless that is turned off. A message is then listed, searched and cited with the papers, as "Email from Jane Roe to John Public, March 10, 2031, re: Schedule".
 
-- `wp lexbunker scan-citations` links case-law citations in a filing to CourtListener.
-- `wp lexbunker produce-emails` writes a Bates-numbered production, every page carrying the hash of the message as collected.
-- `wp lexbunker scan-deadlines` flags the dates in a document and refuses to calculate the deadline, because a relative one usually runs from service, not from filing.
-- `wp lexbunker scan-pii` flags what should be redacted before anything is shared; `redact-add`, `redact-apply` do it.
+Ten tools are registered on the Abilities API, `lexbunker/search`, `lexbunker/document` and `lexbunker/cite` among them, and served over MCP to whatever agent is already running. An agent can ask where the case stands, search it, read any page word for word, list what was filed and heard between two days, list the court's orders, get a citation written the way the court writes it, and read the mail. The tools only read. A page comes back saying whose words it holds: the court's own text, OCR's reading of a scan, or a person's correction of that reading.
 
-It runs with the network off. No account, no server, no telemetry, and no copy of the case on hardware that is not the firm's own.
+The orders tool reads only what the court gave. It ties a notice of entry to an order only when the court's Document List puts both under one motion and that motion has exactly one order filed on or before the notice, and anything less certain is listed untied. It names no deadline. The days filed are the only days it gives.
+
+Connecting an agent makes an application password that opens those tools and nothing else. The site refuses it on every other REST route and on XML-RPC, so an agent holding it cannot change the site.
+
+While an agent reads, the mark at the top of the screen lights and a line beside it says what was read. The list keeps what was asked and the page it led to, never the words of the answer, and it stays on the site.
+
+Most of the tools are commands too. `wp lexbunker search`, `wp lexbunker timeline` and `wp lexbunker cite` give the tools' answers in a terminal, and `wp lexbunker import` reads a folder without the browser. For an exhibit, `wp lexbunker correspondence` writes out a case's messages, each as a PDF beside the message itself, with every attached file and a list of every file's SHA-256.
+
+The plugin has no account, analytics or crash reports, and it never calls a model. Its one request to the internet is a check with GitHub for a newer release, about every twelve hours and with no site address, and one line in `wp-config.php` turns it off. What an agent reads is another matter: a hosted agent sends it to the company that runs it.
